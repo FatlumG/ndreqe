@@ -71,7 +71,6 @@ a:hover {
   color: var(--color-indigo-dark);
 }
 
-/* Focus (keyboard users) */
 :focus-visible {
   outline: 2px solid var(--color-indigo);
   outline-offset: 2px;
@@ -171,7 +170,7 @@ textarea:focus {
   white-space: nowrap;
 }
 
-/* Mobile type sizes */
+/* Mobile sizes */
 @media (max-width: 768px) {
   h1 {
     font-size: 2.25rem;
