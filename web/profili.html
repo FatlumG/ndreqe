@@ -13,7 +13,397 @@
     <link rel="stylesheet" href="./css/layout.css" />
     <link rel="stylesheet" href="./css/variables.css" />
     <link rel="stylesheet" href="./css/pages/index.css" />
-    <title>Document</title>
+    <title>Profili i mjeshtrit | Ndreqe</title>
   </head>
-  <body></body>
+  <body>
+    <header class="site-header">
+      <div class="header-container">
+        <div class="logo">
+          <a href="./index.html" aria-label="Ndreqe - Ballina">
+            <img src="./assets/logos/logo.svg" alt="Ndreqe Logo" />
+          </a>
+          <h1>Ndreqe</h1>
+        </div>
+        <nav class="main-nav">
+          <ul>
+            <li><a href="./index.html">Shërbimet</a></li>
+            <li>
+              <a href="./si-funksionon.html" aria-current="page">
+                Si funksionon
+              </a>
+            </li>
+            <li><a href="#">Për profesionistët</a></li>
+          </ul>
+        </nav>
+        <div class="header-actions">
+          <a href="#" class="btn-login">Kyçu</a>
+          <a href="./index.html" class="btn-primary">Rezervo</a>
+        </div>
+      </div>
+    </header>
+    <main class="profili-page">
+      <div class="container">
+        <p class="breadcrumb">
+          <a href="./index.html">Ballina</a> /
+          <a href="./mjeshtrit.html">Mjeshtrit</a> / Arben Krasniqi
+        </p>
+
+        <div class="profili-grid">
+          <div class="profili-kryesor">
+            <section class="profili-krye">
+              <div class="avatar">AK</div>
+              <div>
+                <h1>Arben Krasniqi</h1>
+                <p>Hidraulik · Prishtinë</p>
+                <p class="meta">
+                  <span class="verifikuar">✓ I verifikuar</span> · ★
+                  <strong>4.9</strong> (127 vlerësime)
+                </p>
+              </div>
+
+              <div class="statistika">
+                <span>🕒 11 vjet përvojë</span>
+                <span>✔ 320 punë të kryera</span>
+                <span>💬 Përgjigjet brenda 1 ore</span>
+              </div>
+            </section>
+
+            <section class="seksion">
+              <h2>Rreth meje</h2>
+              <p>
+                Punoj si hidraulik që nga viti 2015, kryesisht në Prishtinë dhe
+                rrethinë. Merrem me riparime të shpejta, ndërrime rubinetash,
+                bojlerë dhe instalime të plota për banesa e shtëpi.
+              </p>
+              <p>
+                Vij në kohë, e shpjegoj problemin para se të filloj dhe e lë
+                vendin të pastër pas punës. Materialet i sjell vetë ose i blej
+                sipas zgjedhjes suaj, me faturë.
+              </p>
+              <button type="button" class="link-btn">Lexo më shumë ⌄</button>
+            </section>
+
+            <section class="seksion">
+              <h2>Shërbimet dhe çmimet</h2>
+              <table class="tabela-cmime">
+                <thead>
+                  <tr>
+                    <th>Shërbimi</th>
+                    <th>Kohëzgjatja</th>
+                    <th>Çmimi</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Ndërrim rubineti</td>
+                    <td>30–45 min</td>
+                    <td><strong>15€</strong></td>
+                  </tr>
+                  <tr>
+                    <td>Riparim i rrjedhjes</td>
+                    <td>30–60 min</td>
+                    <td><strong>20€</strong></td>
+                  </tr>
+                  <tr>
+                    <td>Montim bojleri</td>
+                    <td>2–3 orë</td>
+                    <td><strong>40€</strong></td>
+                  </tr>
+                  <tr>
+                    <td>Zhbllokim i lavamanit</td>
+                    <td>30 min</td>
+                    <td><strong>15€</strong></td>
+                  </tr>
+                  <tr>
+                    <td>Instalim i WC-së</td>
+                    <td>2 orë</td>
+                    <td><strong>35€</strong></td>
+                  </tr>
+                </tbody>
+              </table>
+            </section>
+
+            <section class="seksion" id="oraret">
+              <h2>Oraret e lira</h2>
+
+              <div class="ditet">
+                <button type="button" class="dita aktive">Sot</button>
+                <button type="button" class="dita">Nesër</button>
+                <button type="button" class="dita">Pre 24</button>
+                <button type="button" class="dita">Sht 25</button>
+                <button type="button" class="dita">Die 26</button>
+                <button type="button" class="dita">Hën 27</button>
+                <button type="button" class="dita">Mar 28</button>
+              </div>
+
+              <div class="oraret">
+                <button type="button" class="orari">09:00</button>
+                <button type="button" class="orari aktiv">10:30</button>
+                <button type="button" class="orari" disabled>12:00</button>
+                <button type="button" class="orari">14:30</button>
+                <button type="button" class="orari">16:00</button>
+              </div>
+
+              <div class="veprimi-orarit">
+                <a href="./rezervo.html" class="btn-primary"
+                  >Vazhdo me rezervimin</a
+                >
+                <span>Sot · 10:30</span>
+              </div>
+            </section>
+
+            <section class="seksion">
+              <h2>Vlerësimet</h2>
+
+              <div class="vleresimet-box">
+                <div class="nota-majtas">
+                  <div class="nota-madhe">4.9</div>
+                  <div class="yjet">★★★★★</div>
+                  <p>127 vlerësime</p>
+
+                  <div class="shiritat">
+                    <div>
+                      <span>5★</span>
+                      <div class="shirit"><span style="width: 90%"></span></div>
+                      <span>114</span>
+                    </div>
+                    <div>
+                      <span>4★</span>
+                      <div class="shirit"><span style="width: 7%"></span></div>
+                      <span>9</span>
+                    </div>
+                    <div>
+                      <span>3★</span>
+                      <div class="shirit"><span style="width: 2%"></span></div>
+                      <span>2</span>
+                    </div>
+                    <div>
+                      <span>2★</span>
+                      <div class="shirit"><span style="width: 1%"></span></div>
+                      <span>1</span>
+                    </div>
+                    <div>
+                      <span>1★</span>
+                      <div class="shirit"><span style="width: 1%"></span></div>
+                      <span>1</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="komentet">
+                  <div class="koment">
+                    <div class="koment-krye">
+                      <span class="avatar-vogel">V</span>
+                      <div>
+                        <strong>Vjosa · Dardani</strong>
+                        <div class="yjet">★★★★★</div>
+                      </div>
+                      <small>12. 10. 2026</small>
+                    </div>
+                    <p>
+                      Erdhi brenda një ore për një rrjedhje nën lavaman. Punë e
+                      pastër dhe çmim i njëjtë si që u tha në fillim.
+                    </p>
+                  </div>
+
+                  <div class="koment">
+                    <div class="koment-krye">
+                      <span class="avatar-vogel">B</span>
+                      <div>
+                        <strong>Besart · Ulpiana</strong>
+                        <div class="yjet">★★★★★</div>
+                      </div>
+                      <small>05. 10. 2026</small>
+                    </div>
+                    <p>
+                      Ndryshoi bojlerin e vjetër dhe e montoi të riun brenda një
+                      pasditeje. Shpjegoi gjithçka qartë.
+                    </p>
+                  </div>
+
+                  <div class="koment">
+                    <div class="koment-krye">
+                      <span class="avatar-vogel">M</span>
+                      <div>
+                        <strong>Mimoza · Arbëria</strong>
+                        <div class="yjet">★★★★★</div>
+                      </div>
+                      <small>28. 09. 2026</small>
+                    </div>
+                    <p>
+                      Shumë profesional. U vonua pak për shkak të trafikut, por
+                      na njoftoi paraprakisht.
+                    </p>
+                  </div>
+
+                  <button type="button" class="btn-outline">
+                    Shfaq më shumë vlerësime
+                  </button>
+                </div>
+              </div>
+            </section>
+
+            <section class="seksion">
+              <h2>Zonat ku punon</h2>
+              <div class="zonat">
+                <span>📍 Prishtinë</span>
+                <span>📍 Fushë Kosovë</span>
+                <span>📍 Graçanicë</span>
+                <span>📍 Obiliq</span>
+              </div>
+            </section>
+          </div>
+
+          <aside class="kartela-rezervimit">
+            <p class="cmimi-nga">nga <strong>15€</strong></p>
+            <p class="shenim">Çmimi final konfirmohet para punës</p>
+            <a href="./rezervo.html" class="btn-primary">Rezervo tani</a>
+            <a href="#oraret" class="btn-outline">Shiko oraret e lira</a>
+            <p class="garanci">
+              ✓ Pa pagesë paraprake · Anulim falas deri 2 orë para
+            </p>
+          </aside>
+        </div>
+
+        <section class="mjeshter-ngjashem">
+          <h2>Mjeshtër të ngjashëm</h2>
+
+          <div class="kartelat-ngjashme">
+            <div class="kartela">
+              <div class="kartela-krye">
+                <span class="avatar-vogel">FG</span>
+                <div>
+                  <strong>Faton Gashi</strong>
+                  <span class="verifikuar">✓ I verifikuar</span>
+                  <p>Hidraulik · Pejë</p>
+                  <p>★ <strong>4.8</strong> · 203 vlerësime</p>
+                </div>
+              </div>
+              <div class="etiketat">
+                <span>Urgjenca</span>
+                <span>Bojlerë</span>
+              </div>
+              <div class="kartela-fundi">
+                <span>nga <strong>18€</strong></span>
+                <div>
+                  <a href="./profili.html" class="btn-outline"
+                    >Shiko profilin</a
+                  >
+                  <a href="./rezervo.html" class="btn-primary">Rezervo</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="kartela">
+              <div class="kartela-krye">
+                <span class="avatar-vogel">BK</span>
+                <div>
+                  <strong>Besnik Kelmendi</strong>
+                  <span class="verifikuar">✓ I verifikuar</span>
+                  <p>Hidraulik · Prishtinë</p>
+                  <p>★ <strong>4.9</strong> · 94 vlerësime</p>
+                </div>
+              </div>
+              <div class="etiketat">
+                <span>Kanalizim</span>
+                <span>Urgjenca</span>
+              </div>
+              <div class="kartela-fundi">
+                <span>nga <strong>15€</strong></span>
+                <div>
+                  <a href="./profili.html" class="btn-outline"
+                    >Shiko profilin</a
+                  >
+                  <a href="./rezervo.html" class="btn-primary">Rezervo</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="kartela">
+              <div class="kartela-krye">
+                <span class="avatar-vogel">KB</span>
+                <div>
+                  <strong>Kushtrim Berisha</strong>
+                  <span class="verifikuar">✓ I verifikuar</span>
+                  <p>Hidraulik · Fushë Kosovë</p>
+                  <p>★ <strong>4.7</strong> · 63 vlerësime</p>
+                </div>
+              </div>
+              <div class="etiketat">
+                <span>Ngrohje qendrore</span>
+                <span>Fundjavë</span>
+              </div>
+              <div class="kartela-fundi">
+                <span>nga <strong>16€</strong></span>
+                <div>
+                  <a href="./profili.html" class="btn-outline"
+                    >Shiko profilin</a
+                  >
+                  <a href="./rezervo.html" class="btn-primary">Rezervo</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+  </body>
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="./index.html" class="logo">
+            <img src="assets/logos/logo.svg" alt="Ndreqe Logo" />
+            <span>Ndreqe</span>
+          </a>
+          <p>Profesionistë të besuar për shtëpinë tënde, në gjithë Kosovën.</p>
+        </div>
+
+        <div class="footer-links">
+          <div>
+            <h3>Kompania</h3>
+            <ul>
+              <li><a href="#">Rreth nesh</a></li>
+              <li><a href="#">Karriera</a></li>
+              <li><a href="#">Kontakt</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3>Shërbimet</h3>
+            <ul>
+              <li><a href="#">Elektricist</a></li>
+              <li><a href="#">Hidraulik</a></li>
+              <li><a href="#">Pastrim</a></li>
+              <li><a href="#">Lyerje</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3>Ndihma</h3>
+            <ul>
+              <li><a href="#">Pyetje të shpeshta</a></li>
+              <li><a href="#">Kushtet e përdorimit</a></li>
+              <li><a href="#">Privatësia</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Ndreqe</p>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook">
+            <img src="./assets/icons/Facebook.svg" alt="Facebook" />
+          </a>
+          <a href="#" aria-label="Instagram">
+            <img src="./assets/icons/Instagram.svg" alt="Instagram" />
+          </a>
+          <a href="#" aria-label="LinkedIn">
+            <img src="./assets/icons/LinkedIn.svg" alt="LinkedIn" />
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
 </html>
