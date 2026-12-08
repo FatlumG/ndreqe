@@ -13,7 +13,305 @@
     <link rel="stylesheet" href="./css/layout.css" />
     <link rel="stylesheet" href="./css/variables.css" />
     <link rel="stylesheet" href="./css/pages/index.css" />
-    <title>Document</title>
+    <title>Mjeshtrit</title>
   </head>
-  <body></body>
+  <body>
+    <header class="site-header">
+      <div class="header-container">
+        <div class="logo">
+          <a href="./index.html" aria-label="Ndreqe - Ballina">
+            <img src="./assets/logos/logo.svg" alt="Ndreqe Logo" />
+          </a>
+          <h1>Ndreqe</h1>
+        </div>
+        <nav class="main-nav">
+          <ul>
+            <li><a href="./index.html">Shërbimet</a></li>
+            <li>
+              <a href="./si-funksionon.html" aria-current="page">
+                Si funksionon
+              </a>
+            </li>
+            <li><a href="#">Për profesionistët</a></li>
+          </ul>
+        </nav>
+        <div class="header-actions">
+          <a href="#" class="btn-login">Kyçu</a>
+          <a href="./index.html" class="btn-primary">Rezervo</a>
+        </div>
+      </div>
+      <section class="hero-kerkimit">
+  <div class="hero-permbajtja">
+    <nav class="shtegu" aria-label="Breadcrumb">
+      <a href="./index.html">Ballina</a>
+      <span>/</span>
+      <span>Mjeshtrit</span>
+    </nav>
+
+    <h1>Gjej mjeshtrin e duhur</h1>
+    <p>Mjeshtër të verifikuar me çmime të qarta dhe vlerësime të vërteta.</p>
+
+    <form class="shiriti-kerkimit" role="search">
+      <svg class="ikona-lupe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <circle cx="11" cy="11" r="7" />
+        <line x1="21" y1="21" x2="16.65" y2="16.65" />
+      </svg>
+      <input
+        type="search"
+        placeholder="Kërko sipas emrit ose shërbimit"
+        aria-label="Kërko sipas emrit ose shërbimit"
+      />
+      <button type="submit" class="butoni-kerko">Kërko</button>
+    </form>
+  </div>
+</section>
+    </header>
+    <main class="mjeshtrit-main">
+  <div class="mjeshtrit-layout">
+    <aside class="filtrat-panel" aria-label="Filtrat">
+      <h2>Filtrat</h2>
+
+      <div class="filtri-bllok">
+        <span class="filtri-emer">Shërbimi</span>
+        <label><input type="checkbox" /> Hidraulik</label>
+        <label><input type="checkbox" /> Elektrikist</label>
+        <label><input type="checkbox" /> Montues</label>
+        <label><input type="checkbox" /> Pastrim</label>
+        <label><input type="checkbox" /> Lyerje</label>
+        <label><input type="checkbox" /> Mekanik</label>
+      </div>
+
+      <div class="filtri-bllok">
+        <label for="qyteti" class="filtri-emer">Qyteti</label>
+        <select id="qyteti" class="filtri-select">
+          <option selected>Të gjitha qytetet</option>
+          <option>Prishtinë</option>
+          <option>Prizren</option>
+          <option>Gjilan</option>
+          <option>Pejë</option>
+          <option>Ferizaj</option>
+        </select>
+      </div>
+
+      <div class="filtri-bllok">
+        <span class="filtri-emer">Vlerësimi</span>
+        <label><input type="radio" name="vleresimi" /> 4.5 e lart</label>
+        <label><input type="radio" name="vleresimi" checked /> 4.0 e lart</label>
+        <label><input type="radio" name="vleresimi" /> Të gjitha</label>
+      </div>
+
+      <div class="filtri-bllok">
+        <div class="filtri-emer"><span>Çmimi deri në</span><span class="cmimi-aktiv">100€</span></div>
+        <input type="range" min="10" max="100" value="100" class="cmimi-range" aria-label="Çmimi deri në" />
+        <div class="cmimi-skajet"><span>10€</span><span>100€</span></div>
+      </div>
+
+      <div class="filtri-bllok">
+        <label><input type="checkbox" checked /> Vetëm të verifikuar</label>
+      </div>
+
+      <button type="button" class="btn-apliko">Apliko filtrat</button>
+      <button type="button" class="btn-pastro">Pastro filtrat</button>
+    </aside>
+
+    <section class="rezultatet-panel" aria-label="Rezultatet">
+      <div class="rezultatet-krye">
+        <h2>48 mjeshtër u gjetën</h2>
+        <div class="rendit-grupi">
+          <label for="rendit">Rendit sipas</label>
+          <select id="rendit" class="filtri-select">
+            <option selected>Vlerësimi më i lartë</option>
+            <option>Çmimi: më i ulët</option>
+            <option>Çmimi: më i lartë</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="chips-rresht">
+        <span class="chip">4.0 e lart ×</span>
+        <span class="chip">Të verifikuar ×</span>
+        <button type="button" class="btn-pastro">Pastro të gjitha</button>
+      </div>
+
+      <div class="kartelat-rrjeta">
+        <article class="kartela">
+          <div class="kartela-krye">
+            <div class="inicialet">DB</div>
+            <div>
+              <div class="emer-badge"><h3>Drita Berisha</h3><span class="badge">✓ E verifikuar</span></div>
+              <p class="detaje">Pastrim · Prizren</p>
+              <p class="nota">★ <strong>5.0</strong> · 86 vlerësime</p>
+            </div>
+          </div>
+          <div class="etiketa-rresht"><span>Pastrim i thellë</span><span>Produkte eko</span></div>
+          <div class="kartela-fund">
+            <div class="cmimi">nga <strong>12€</strong></div>
+            <div class="veprimet">
+              <a href="./profili.html" class="btn-dytesor">Shiko profilin</a>
+              <a href="./profili.html#rezervo" class="btn-kryesor">Rezervo</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="kartela">
+          <div class="kartela-krye">
+            <div class="inicialet">AK</div>
+            <div>
+              <div class="emer-badge"><h3>Arben Krasniqi</h3><span class="badge">✓ I verifikuar</span></div>
+              <p class="detaje">Elektrikist · Prishtinë</p>
+              <p class="nota">★ <strong>4.9</strong> · 127 vlerësime</p>
+            </div>
+          </div>
+          <div class="etiketa-rresht"><span>Urgjenca</span><span>Fundjavë</span></div>
+          <div class="kartela-fund">
+            <div class="cmimi">nga <strong>15€</strong></div>
+            <div class="veprimet">
+              <a href="./profili.html" class="btn-dytesor">Shiko profilin</a>
+              <a href="./profili.html#rezervo" class="btn-kryesor">Rezervo</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="kartela">
+          <div class="kartela-krye">
+            <div class="inicialet">TR</div>
+            <div>
+              <div class="emer-badge"><h3>Teuta Rexhepi</h3><span class="badge">✓ E verifikuar</span></div>
+              <p class="detaje">Pastrim · Gjilan</p>
+              <p class="nota">★ <strong>4.9</strong> · 77 vlerësime</p>
+            </div>
+          </div>
+          <div class="etiketa-rresht"><span>Zyra</span><span>Fundjavë</span></div>
+          <div class="kartela-fund">
+            <div class="cmimi">nga <strong>14€</strong></div>
+            <div class="veprimet">
+              <a href="./profili.html" class="btn-dytesor">Shiko profilin</a>
+              <a href="./profili.html#rezervo" class="btn-kryesor">Rezervo</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="kartela">
+          <div class="kartela-krye">
+            <div class="inicialet">FG</div>
+            <div>
+              <div class="emer-badge"><h3>Faton Gashi</h3><span class="badge">✓ I verifikuar</span></div>
+              <p class="detaje">Hidraulik · Pejë</p>
+              <p class="nota">★ <strong>4.8</strong> · 203 vlerësime</p>
+            </div>
+          </div>
+          <div class="etiketa-rresht"><span>Urgjenca</span><span>Bojlerë</span></div>
+          <div class="kartela-fund">
+            <div class="cmimi">nga <strong>18€</strong></div>
+            <div class="veprimet">
+              <a href="./profili.html" class="btn-dytesor">Shiko profilin</a>
+              <a href="./profili.html#rezervo" class="btn-kryesor">Rezervo</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="kartela">
+          <div class="kartela-krye">
+            <div class="inicialet">IM</div>
+            <div>
+              <div class="emer-badge"><h3>Ilir Morina</h3><span class="badge">✓ I verifikuar</span></div>
+              <p class="detaje">Mekanik · Ferizaj</p>
+              <p class="nota">★ <strong>4.8</strong> · 141 vlerësime</p>
+            </div>
+          </div>
+          <div class="etiketa-rresht"><span>Në vend</span><span>Diagnostikim</span></div>
+          <div class="kartela-fund">
+            <div class="cmimi">nga <strong>30€</strong></div>
+            <div class="veprimet">
+              <a href="./profili.html" class="btn-dytesor">Shiko profilin</a>
+              <a href="./profili.html#rezervo" class="btn-kryesor">Rezervo</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="kartela">
+          <div class="kartela-krye">
+            <div class="inicialet">BH</div>
+            <div>
+              <div class="emer-badge"><h3>Blerim Hoxha</h3><span class="badge">✓ I verifikuar</span></div>
+              <p class="detaje">Montues · Prishtinë</p>
+              <p class="nota">★ <strong>4.7</strong> · 64 vlerësime</p>
+            </div>
+          </div>
+          <div class="etiketa-rresht"><span>Mobilje</span><span>Fundjavë</span></div>
+          <div class="kartela-fund">
+            <div class="cmimi">nga <strong>20€</strong></div>
+            <div class="veprimet">
+              <a href="./profili.html" class="btn-dytesor">Shiko profilin</a>
+              <a href="./profili.html#rezervo" class="btn-kryesor">Rezervo</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="me-shume-wrap">
+        <button type="button" class="btn-dytesor">Shfaq më shumë</button>
+      </div>
+    </section>
+  </div>
+</main>
+  </body>
+   <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="./index.html" class="logo">
+            <img src="assets/logos/logo.svg" alt="Ndreqe Logo" />
+            <span>Ndreqe</span>
+          </a>
+          <p>Profesionistë të besuar për shtëpinë tënde, në gjithë Kosovën.</p>
+        </div>
+
+        <div class="footer-links">
+          <div>
+            <h3>Kompania</h3>
+            <ul>
+              <li><a href="#">Rreth nesh</a></li>
+              <li><a href="#">Karriera</a></li>
+              <li><a href="#">Kontakt</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3>Shërbimet</h3>
+            <ul>
+              <li><a href="#">Elektricist</a></li>
+              <li><a href="#">Hidraulik</a></li>
+              <li><a href="#">Pastrim</a></li>
+              <li><a href="#">Lyerje</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3>Ndihma</h3>
+            <ul>
+              <li><a href="#">Pyetje të shpeshta</a></li>
+              <li><a href="#">Kushtet e përdorimit</a></li>
+              <li><a href="#">Privatësia</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Ndreqe</p>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook">
+            <img src="./assets/icons/Facebook.svg" alt="Facebook" />
+          </a>
+          <a href="#" aria-label="Instagram">
+            <img src="./assets/icons/Instagram.svg" alt="Instagram" />
+          </a>
+          <a href="#" aria-label="LinkedIn">
+            <img src="./assets/icons/LinkedIn.svg" alt="LinkedIn" />
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
 </html>
