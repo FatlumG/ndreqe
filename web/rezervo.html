@@ -9,11 +9,168 @@
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="./css/base.css" />
-    <link rel="stylesheet" href="./css/layout.css" />
-    <link rel="stylesheet" href="./css/variables.css" />
-    <link rel="stylesheet" href="./css/pages/index.css" />
     <title>Document</title>
   </head>
-  <body></body>
+  <body>
+    <header class="site-header">
+      <div class="logo">
+        <a href="./index.html" aria-label="Ndreqe - Ballina">
+          <img src="./assets/logos/logo.svg" alt="Ndreqe Logo" />
+        </a>
+        <h1>Ndreqe</h1>
+      </div>
+      <nav class="main-nav">
+        <ul>
+          <li><a href="./index.html">Shërbimet</a></li>
+          <li>
+            <a href="./si-funksionon.html" aria-current="page">
+              Si funksionon
+            </a>
+          </li>
+          <li><a href="#">Për profesionistët</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a href="#" class="btn-login">Kyçu</a>
+        <a href="./index.html" class="btn-primary">Rezervo</a>
+      </div>
+    </header>
+    <main>
+      <header>
+        <nav aria-label="Breadcrumb">
+          <a href="#">Ballina</a> / <a href="#">Mjeshtrit</a> /
+          <a href="#">Arben Krasniqi</a> /
+          <span>Rezervo</span>
+        </nav>
+        <h1>Rezervo mjeshtrin</h1>
+      </header>
+      <ol class="steps">
+        <li class="active"><span>1</span> Shërbimi dhe orari</li>
+        <li><span>2</span> Të dhënat e tua</li>
+        <li><span>3</span> Konfirmimi</li>
+      </ol>
+      <div class="booking-container">
+        <section class="booking-form">
+          <h2>Shërbimi dhe orari</h2>
+          <form>
+            <div class="form-group">
+              <label for="sherbimi">Shërbimi</label>
+              <select id="sherbimi" name="sherbimi">
+                <option value="15" selected>Ndërrim rubineti – 15€</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="data">Data</label>
+              <input type="date" id="data" name="data" value="2026-10-22" />
+            </div>
+            <div class="form-group">
+              <label>Ora</label>
+              <div class="time-slots">
+                <button type="button">09:00</button>
+                <button type="button" class="selected">10:30</button>
+                <button type="button" disabled>12:00</button>
+                <button type="button">14:30</button>
+                <button type="button">16:00</button>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="pershkrimi">Përshkruaj problemin</label>
+              <textarea
+                id="pershkrimi"
+                name="pershkrimi"
+                rows="4"
+                maxlength="300"
+                placeholder="p.sh. Rubineti i kuzhinës pikon edhe kur është i mbyllur."
+              ></textarea>
+              <div class="helper-text">
+                <span>Sa më shumë detaje, aq më i saktë çmimi.</span>
+                <span>0 / 300</span>
+              </div>
+            </div>
+            <hr />
+            <div class="form-actions">
+              <button type="submit" class="btn-primary">Vazhdo</button>
+            </div>
+          </form>
+        </section>
+        <aside class="booking-summary">
+          <div class="provider-info">
+            <div class="avatar">AK</div>
+            <div>
+              <h3>Arben Krasniqi <span class="badge">✓ I verifikuar</span></h3>
+              <p>Hidraulik • ★ 4.9</p>
+            </div>
+          </div>
+          <hr />
+          <ul class="summary-details">
+            <li><span>Shërbimi</span> <strong>Ndërrim rubineti</strong></li>
+            <li><span>Data</span> <strong>E enjte, 22 tetor</strong></li>
+            <li><span>Ora</span> <strong>10:30</strong></li>
+            <li><span>Adresa</span> <strong>—</strong></li>
+          </ul>
+          <hr />
+          <div class="price-row">
+            <span>Çmimi nga</span>
+            <strong>15€</strong>
+          </div>
+          <div class="info-box">
+            <p>Paguan pasi të kryhet puna. Anulim falas deri 2 orë para.</p>
+          </div>
+        </aside>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <div class="footer-container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="./index.html" aria-label="Ndreqe - Ballina">
+              <img src="./assets/logos/logo.svg" alt="Ndreqe Logo" />
+            </a>
+            <p class="footer-tagline">
+              Profesionistë të besuar për shtëpinë tënde, në gjithë Kosovën.
+            </p>
+          </div>
+          <div>
+            <h3 class="footer-col-title">Kompania</h3>
+            <ul class="footer-links">
+              <li><a href="#">Rreth nesh</a></li>
+              <li><a href="#">Karriera</a></li>
+              <li><a href="#">Kontakt</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="footer-col-title">Shërbimet</h3>
+            <ul class="footer-links">
+              <li><a href="#">Elektricist</a></li>
+              <li><a href="#">Hidraulik</a></li>
+              <li><a href="#">Pastrim</a></li>
+              <li><a href="#">Lyerje</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="footer-col-title">Ndihma</h3>
+            <ul class="footer-links">
+              <li><a href="#">Pyetje të shpeshta</a></li>
+              <li><a href="#">Kushtet e përdorimit</a></li>
+              <li><a href="#">Privatësia</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2026 Ndreqe</p>
+          <div class="social-links">
+            <a href="#" aria-label="Facebook">
+              <img src="./assets/icons/Facebook.svg" alt="Facebook" />
+            </a>
+            <a href="#" aria-label="Instagram">
+              <img src="./assets/icons/Instagram.svg" alt="Instagram" />
+            </a>
+            <a href="#" aria-label="LinkedIn">
+              <img src="./assets/icons/LinkedIn.svg" alt="LinkedIn" />
+            </a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
 </html>
