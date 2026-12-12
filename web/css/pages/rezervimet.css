@@ -1,0 +1,268 @@
+@import url("../base.css");
+@import url("../layout.css");
+@import url("../variables.css");
+
+.reservations-container {
+  max-width: var(--container-width);
+  margin: 0 auto;
+  padding: 0 var(--space-3);
+}
+
+/* ---------- Hero ---------- */
+.page-hero {
+  padding: var(--space-5) 0;
+  margin-bottom: var(--space-5);
+  background: var(--color-indigo-light);
+}
+
+.page-hero h2 {
+  margin: var(--space-2) 0;
+  font-size: var(--text-3xl);
+}
+
+.breadcrumb,
+.hero-text,
+.stat-label {
+  color: var(--color-muted);
+  font-size: var(--text-xs);
+}
+
+.breadcrumb span {
+  color: var(--color-ink);
+  font-weight: 600;
+}
+
+/* ---------- Stats ---------- */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-3);
+  margin-bottom: var(--space-5);
+}
+
+.stat-card {
+  padding: var(--space-3);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-lg);
+}
+
+.stat-number {
+  color: var(--color-ink);
+  font-size: var(--text-2xl);
+  font-weight: 800;
+}
+
+/* ---------- Tabs + search ---------- */
+.filters-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  margin-bottom: var(--space-3);
+}
+
+.reservation-tabs {
+  display: flex;
+  gap: var(--space-2);
+}
+
+.tab-button {
+  padding: 10px 12px;
+  border: none;
+  border-bottom: 2px solid transparent;
+  background: none;
+  color: var(--color-muted);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.tab-button:hover,
+.tab-button[aria-pressed="true"] {
+  color: var(--color-indigo);
+}
+
+.tab-button[aria-pressed="true"] {
+  border-bottom-color: var(--color-indigo);
+}
+
+.search-wrapper {
+  position: relative;
+  width: 260px;
+}
+
+.search-icon {
+  position: absolute;
+  top: 8px;
+  left: 12px;
+  color: var(--color-indigo);
+  font-size: 18px;
+}
+
+.reservation-search {
+  width: 100%;
+  padding: 10px 12px 10px 34px;
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius);
+  font-size: var(--text-xs);
+}
+
+.tab-button:focus,
+.action-button:focus,
+.reservation-search:focus {
+  outline: 2px solid var(--color-indigo);
+}
+
+/* ---------- Table ---------- */
+.table-wrapper {
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+.reservations-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: var(--text-xs);
+}
+
+.reservations-table th {
+  padding: 12px;
+  background: var(--color-mist);
+  color: var(--color-muted);
+}
+
+.reservations-table td {
+  padding: 14px 12px;
+  border-bottom: 1px solid var(--color-line);
+  color: var(--color-slate);
+}
+
+.reservations-table tr:last-child td {
+  border-bottom: none;
+}
+
+.master-avatar {
+  display: inline-block;
+  width: 24px;
+  height: 24px;
+  margin-right: 8px;
+  border-radius: 50%;
+  background: var(--color-indigo-light);
+  color: var(--color-indigo);
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 24px;
+  text-align: center;
+}
+
+/* ---------- Status ---------- */
+.status-badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: var(--radius-full);
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.status-confirmed {
+  color: var(--color-indigo);
+  background: var(--color-indigo-light);
+}
+
+.status-pending {
+  color: var(--color-warning);
+  background: var(--yellow-light);
+}
+
+.status-done {
+  color: var(--color-success);
+  background: var(--green-light);
+}
+
+.status-cancelled {
+  color: var(--color-muted);
+  background: var(--color-mist);
+}
+
+/* ---------- Buttons ---------- */
+.action-button {
+  margin-right: 6px;
+  padding: 5px 12px;
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-full);
+  background: var(--color-white);
+  color: var(--color-ink);
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.action-button:hover {
+  background: var(--color-mist);
+}
+
+.cancel-button {
+  color: var(--color-error);
+  border-color: var(--red-border);
+}
+
+.review-button {
+  color: var(--color-indigo);
+  border-color: var(--color-indigo);
+}
+
+.rated {
+  color: var(--color-muted);
+  font-size: 11px;
+}
+
+/* ---------- Total ---------- */
+.table-total {
+  margin: var(--space-3) 0 var(--space-6);
+  text-align: right;
+  color: var(--color-ink);
+  font-size: var(--text-xs);
+  font-weight: 700;
+}
+
+/* ---------- Mobile ---------- */
+@media (max-width: 768px) {
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .search-wrapper {
+    width: 100%;
+  }
+
+  /* Tabela bëhet karta */
+  .table-wrapper {
+    border: none;
+  }
+
+  .reservations-table thead {
+    display: none;
+  }
+
+  .reservations-table,
+  .reservations-table tbody,
+  .reservations-table tr,
+  .reservations-table td {
+    display: block;
+  }
+
+  .reservations-table tr {
+    margin-bottom: var(--space-3);
+    padding: var(--space-2);
+    border: 1px solid var(--color-line);
+    border-radius: var(--radius);
+  }
+
+  .reservations-table td {
+    padding: 6px 8px;
+    border-bottom: none;
+  }
+}
