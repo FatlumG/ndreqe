@@ -9,15 +9,10 @@
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="./css/base.css" />
-    <link rel="stylesheet" href="./css/layout.css" />
-    <link rel="stylesheet" href="./css/variables.css" />
     <link rel="stylesheet" href="./css/pages/rezervimet.css" />
     <title>Rezervimet e mia | Ndreqe</title>
   </head>
-
   <body>
-    <!-- Header i kolegut -->
     <header class="site-header">
       <div class="logo">
         <a href="./index.html" aria-label="Ndreqe - Ballina">
@@ -41,9 +36,7 @@
         <a href="./index.html" class="btn-primary">Rezervo</a>
       </div>
     </header>
-
     <main>
-      <!-- Hero -->
       <section class="page-hero">
         <div class="reservations-container">
           <p class="breadcrumb">
@@ -55,9 +48,7 @@
           </p>
         </div>
       </section>
-
       <div class="reservations-container">
-        <!-- Stats -->
         <section class="stats-grid">
           <div class="stat-card">
             <p class="stat-label">Të ardhshme</p>
@@ -72,10 +63,12 @@
             <p class="stat-number">1</p>
           </div>
         </section>
-
-        <!-- Tabs and search -->
         <section class="filters-row">
-          <div class="reservation-tabs" role="group" aria-label="Filtro rezervimet">
+          <div
+            class="reservation-tabs"
+            role="group"
+            aria-label="Filtro rezervimet"
+          >
             <button type="button" class="tab-button" aria-pressed="true">
               Të gjitha
             </button>
@@ -89,7 +82,6 @@
               Të anuluara
             </button>
           </div>
-
           <div class="search-wrapper">
             <span class="search-icon" aria-hidden="true">⌕</span>
             <input
@@ -100,8 +92,6 @@
             />
           </div>
         </section>
-
-        <!-- Table -->
         <section class="table-wrapper">
           <table class="reservations-table">
             <thead>
@@ -125,11 +115,15 @@
                 <td>14:30</td>
                 <td>20€</td>
                 <td>
-                  <span class="status-badge status-confirmed">● Konfirmuar</span>
+                  <span class="status-badge status-confirmed"
+                    >● Konfirmuar</span
+                  >
                 </td>
                 <td>
                   <button type="button" class="action-button">Detajet</button>
-                  <button type="button" class="action-button cancel-button">Anulo</button>
+                  <button type="button" class="action-button cancel-button">
+                    Anulo
+                  </button>
                 </td>
               </tr>
               <tr>
@@ -139,10 +133,14 @@
                 <td>18.01.2027</td>
                 <td>10:00</td>
                 <td>20€</td>
-                <td><span class="status-badge status-pending">● Në pritje</span></td>
+                <td>
+                  <span class="status-badge status-pending">● Në pritje</span>
+                </td>
                 <td>
                   <button type="button" class="action-button">Detajet</button>
-                  <button type="button" class="action-button cancel-button">Anulo</button>
+                  <button type="button" class="action-button cancel-button">
+                    Anulo
+                  </button>
                 </td>
               </tr>
               <tr>
@@ -183,17 +181,16 @@
                 <td>
                   <span class="status-badge status-cancelled">● E anuluar</span>
                 </td>
-                <td><button type="button" class="action-button">Detajet</button></td>
+                <td>
+                  <button type="button" class="action-button">Detajet</button>
+                </td>
               </tr>
             </tbody>
           </table>
         </section>
-
         <p class="table-total">Gjithsej të shpenzuara: 98€</p>
       </div>
     </main>
-
-    <!-- Footer i kolegut -->
     <footer class="site-footer">
       <div class="footer-container">
         <div class="footer-grid">
