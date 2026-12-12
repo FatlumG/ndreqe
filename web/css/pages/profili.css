@@ -1,5 +1,7 @@
-@import url(../base.css);
-@import url(../variables.css);
+@import url("../base.css");
+@import url("../variables.css");
+@import url("../layout.css");
+
 .profili-page {
   background-color: var(--color-bg, #f8f9fc);
   color: var(--color-ink, #161537);
