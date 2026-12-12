@@ -1,0 +1,267 @@
+@import url(../variables.css);
+@import url(../base.css);
+@import url(../layout.css);
+
+main {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 40px 24px;
+}
+
+main > header {
+  margin-bottom: 24px;
+}
+
+main > header nav {
+  font-size: 13px;
+  color: #6b7280;
+  margin-bottom: 12px;
+}
+
+main > header nav a {
+  color: #6b7280;
+}
+
+main > header nav span {
+  color: #161537;
+  font-weight: 600;
+}
+
+main > header h1 {
+  font-size: 32px;
+  color: #161537;
+}
+
+.steps {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.steps li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13.5px;
+  color: #6b7280;
+}
+
+.steps li:not(:last-child)::after {
+  content: "";
+  width: 60px;
+  height: 1px;
+  background: #e5e7eb;
+  margin-left: 6px;
+}
+
+.steps li span {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  border: 1px solid #d1d5db;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.steps li.active {
+  color: #4f46e5;
+  font-weight: 600;
+}
+
+.steps li.active span {
+  background: #4f46e5;
+  border-color: #4f46e5;
+  color: #ffffff;
+}
+
+.booking-container {
+  display: grid;
+  grid-template-columns: 1fr 340px;
+  gap: 28px;
+  align-items: start;
+}
+
+.booking-form {
+  background: #ffffff;
+  border: 1px solid #eef0f6;
+  border-radius: 16px;
+  padding: 28px;
+}
+
+.booking-summary {
+  background: #ffffff;
+  border: 1px solid #eef0f6;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 10px 30px rgba(22, 21, 55, 0.06);
+}
+
+.booking-form h2 {
+  font-size: 20px;
+  margin-bottom: 22px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: #161537;
+  margin-bottom: 8px;
+}
+
+.booking-form select,
+.booking-form input,
+.booking-form textarea {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  font-size: 14px;
+}
+
+.booking-form input[type="date"] {
+  max-width: 220px;
+}
+
+.time-slots {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.time-slots button {
+  padding: 8px 18px;
+  border-radius: 20px;
+  border: 1px solid #e5e7eb;
+  background: #ffffff;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.time-slots button.selected {
+  background: #4f46e5;
+  border-color: #4f46e5;
+  color: #ffffff;
+}
+
+.time-slots button:disabled {
+  background: #f3f4f6;
+  border-color: #f3f4f6;
+  color: #9ca3af;
+  text-decoration: line-through;
+  cursor: not-allowed;
+}
+
+.helper-text {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: #6b7280;
+  margin-top: 6px;
+}
+
+main hr {
+  border: none;
+  border-top: 1px solid #eef0f6;
+  margin: 22px 0;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.provider-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.avatar {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: #e0e7ff;
+  color: #4f46e5;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.provider-info h3 {
+  font-size: 15px;
+  margin-bottom: 4px;
+}
+
+.badge {
+  background: #eef2ff;
+  color: #4f46e5;
+  font-size: 11px;
+  padding: 2px 8px;
+  border-radius: 12px;
+}
+
+.provider-info p {
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.summary-details {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.summary-details li {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13.5px;
+}
+
+.summary-details li span {
+  color: #6b7280;
+}
+
+.price-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.price-row strong {
+  font-size: 24px;
+  color: #161537;
+}
+
+.info-box {
+  background: #f8fafc;
+  border: 1px solid #eef0f6;
+  border-radius: 10px;
+  padding: 12px;
+  font-size: 12.5px;
+  color: #6b7280;
+}
+
+@media (max-width: 900px) {
+  .booking-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .steps {
+    flex-wrap: wrap;
+  }
+  .steps li:not(:last-child)::after {
+    display: none;
+  }
+}
