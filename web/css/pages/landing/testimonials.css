@@ -1,0 +1,80 @@
+/* ================= TESTIMONIALS ================= */
+
+.testimonials {
+  padding: var(--space-7) var(--space-4);
+}
+
+.testimonials-container {
+  max-width: 745px;
+  margin: 0 auto;
+}
+
+.testimonial-card {
+  margin: 0;
+  padding: var(--space-6);
+  background: var(--color-white);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow);
+}
+
+.testimonial-quote-icon {
+  margin-bottom: var(--space-4);
+}
+
+.testimonial-card p {
+  margin-bottom: var(--space-4);
+  font-family: var(--font-heading);
+  font-size: var(--text-lg);
+  font-weight: 600;
+  line-height: 1.6;
+  color: var(--color-ink);
+}
+
+.testimonial-author {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.testimonial-avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 36px;
+  height: 36px;
+  font-size: var(--text-xs);
+  font-weight: 600;
+  color: var(--color-indigo);
+  background: var(--color-indigo-light);
+  border-radius: var(--radius-full);
+}
+
+.testimonial-author-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.testimonial-author-name {
+  font-size: var(--text-xs);
+  font-weight: 600;
+  color: var(--color-ink);
+}
+
+.testimonial-author-city {
+  font-size: 0.75rem;
+  color: var(--color-muted);
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 700px) {
+  .testimonial-card {
+    padding: var(--space-4);
+  }
+
+  .testimonial-card p {
+    font-size: var(--text-base);
+  }
+}

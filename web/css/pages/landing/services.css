@@ -1,5 +1,4 @@
-
-/* SERVICES SECTION */
+/* ================= SERVICES SECTION ================= */
 
 .services-container {
   max-width: var(--container-width);
@@ -123,7 +122,77 @@
   color: var(--color-indigo-dark);
 }
 
-/* Responsive design */
+/* ================= SI FUNKSIONON ================= */
+
+.how-it-works-page {
+  max-width: var(--container-width);
+  margin: 0 auto;
+  padding: var(--space-7) var(--space-4);
+}
+
+.how-it-works-hero{
+  margin-bottom: 50px;
+}
+
+.how-it-works-section {
+  padding: var(--space-6);
+  background: var(--color-mist);
+  border-radius: var(--radius-lg);
+}
+
+.how-it-works-section .section-header {
+  margin-bottom: var(--space-4);
+}
+
+.how-it-works-section .section-header h2 {
+  font-size: var(--text-xl);
+}
+
+.steps-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-6);
+  max-width: 720px;
+}
+
+.step-number {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  margin-bottom: var(--space-3);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--color-white);
+  background: var(--color-indigo);
+  border-radius: var(--radius-full);
+}
+
+.step-title {
+  margin-bottom: var(--space-3);
+  font-size: var(--text-base);
+  font-weight: 700;
+}
+
+.step-description {
+  font-size: var(--text-xs);
+  line-height: 1.6;
+  color: var(--color-slate);
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 700px) {
+  .how-it-works-section {
+    padding: var(--space-4);
+  }
+
+  .steps-list {
+    grid-template-columns: 1fr;
+    gap: var(--space-4);
+  }
+}
 
 @media (max-width: 768px) {
   .services-grid {

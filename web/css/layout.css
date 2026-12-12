@@ -2,6 +2,14 @@
 @import url(./variables.css);
 
 /* HEADER */
+.hero-header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 10;
+  background: transparent;
+}
 
 .site-header {
   display: flex;
@@ -73,7 +81,8 @@
   font-weight: 600;
   border-radius: var(--radius-full);
   white-space: nowrap;
-}.site-header .header-container {
+}
+.site-header .header-container {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -203,8 +212,8 @@
 }
 
 .social-links img {
-  width: 15px;
-  height: 15px;
+  width: 40px;
+  height: 40px;
   object-fit: contain;
 }
 

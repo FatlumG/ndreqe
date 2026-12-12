@@ -1,6 +1,6 @@
 .top-rated-professionals-section {
   max-width: var(--container-width);
-  margin: 0 auto;
+  margin: 50px auto;
   padding: var(--space-5) var(--space-6);
 }
 
@@ -144,4 +144,67 @@
 
 .professional-booking-information button:hover {
   background-color: var(--color-indigo-dark);
+}
+
+/* ================= BANNER PËR PROFESIONISTËT ================= */
+
+.professional-banner {
+  padding: var(--space-6) var(--space-4);
+  background: var(--color-indigo);
+}
+
+.professional-banner-content {
+  max-width: var(--container-width);
+  margin: 0 auto;
+}
+
+.professional-banner-text h2 {
+  margin-bottom: var(--space-2);
+  font-size: var(--text-2xl);
+  color: var(--color-white);
+}
+
+.professional-banner-text p {
+  margin-bottom: var(--space-4);
+  font-size: var(--text-sm);
+  color: var(--color-indigo-light);
+}
+
+.professional-banner-button {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: 42px;
+  padding: 0 var(--space-4);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  color: var(--color-indigo-dark);
+  background: var(--color-white);
+  border-radius: var(--radius-full);
+  transition: background-color var(--transition);
+}
+
+.professional-banner-button:hover {
+  color: var(--color-indigo-dark);
+  background: var(--color-indigo-light);
+}
+
+.professional-banner-button span {
+  transition: transform var(--transition);
+}
+
+.professional-banner-button:hover span {
+  transform: translateX(3px);
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 700px) {
+  .professional-banner-text h2 {
+    font-size: var(--text-xl);
+  }
+
+  .professional-banner-text h2 br {
+    display: none;
+  }
 }

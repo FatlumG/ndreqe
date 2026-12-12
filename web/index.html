@@ -9,14 +9,11 @@
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="./css/base.css" />
-    <link rel="stylesheet" href="./css/layout.css" />
-    <link rel="stylesheet" href="./css/variables.css" />
-    <link rel="stylesheet" href="./css/pages/landing/services.css" />
+    <link rel="stylesheet" href="./css/pages/landing.css" />
     <title>Ndreqe</title>
   </head>
   <body>
-    <header class="site-header">
+    <header class="site-header hero-header">
       <div class="header-container">
         <div class="logo">
           <a href="./index.html" aria-label="Ndreqe - Ballina">
@@ -43,70 +40,66 @@
     </header>
     <main>
       <section class="hero-section">
-        <div class="hero-content">
-          <h1>Çfarë prishet, ndreqet.</h1>
-          <p>
-            Gjej profesionistë të verifikuar për shtëpinë tënde dhe rezervo në
-            pak minuta.
-          </p>
-          <div class="hero-filters">
-            <div class="hero-filter">
-              <img src="./assets/icons/search.svg" alt="Search icon" />
-              <div class="filter-inputs">
-                <label for="sherbimi">Sherbimi</label>
-                <input
-                  type="text"
-                  name="sherbimi"
-                  id="sherbimi"
-                  placeholder="Çfarë të duhet?"
-                />
+        <div class="hero-container">
+          <div class="hero-content">
+            <h1>Çfarë prishet, ndreqet.</h1>
+            <p>
+              Gjej profesionistë të verifikuar për shtëpinë tënde dhe rezervo në
+              pak minuta.
+            </p>
+            <form class="hero-filters" action="./mjeshtrit.html" method="get">
+              <div class="hero-filter">
+                <img src="./assets/icons/search.svg" alt="" />
+                <div class="filter-inputs">
+                  <label for="sherbimi">Shërbimi</label>
+                  <input
+                    type="text"
+                    name="sherbimi"
+                    id="sherbimi"
+                    placeholder="Çfarë të duhet?"
+                  />
+                </div>
               </div>
-            </div>
-            <div class="hero-filter">
-              <img src="./assets/icons/location.svg" alt="Location icon" />
-              <div class="filter-inputs">
-                <label for="qyteti">Qyteti</label>
-                <select name="qyteti" id="qyteti">
-                  <option value="Prishtinë">Prishtinë</option>
-                  <option value="Prizren">Prizren</option>
-                  <option value="Pejë">Pejë</option>
-                  <option value="Gjakovë">Gjakovë</option>
-                  <option value="Mitrovicë">Mitrovicë</option>
-                  <option value="Gjilan">Gjilan</option>
-                  <option value="Ferizaj">Ferizaj</option>
-                  <option value="Podujevë">Podujevë</option>
-                  <option value="Vushtrri">Vushtrri</option>
-                  <option value="Suharekë">Suharekë</option>
-                  <option value="Rahovec">Rahovec</option>
-                  <option value="Malishevë">Malishevë</option>
-                  <option value="Drenas">Drenas</option>
-                  <option value="Lipjan">Lipjan</option>
-                  <option value="Kamenicë">Kamenicë</option>
-                  <option value="Viti">Viti</option>
-                  <option value="Skenderaj">Skenderaj</option>
-                  <option value="Deçan">Deçan</option>
-                  <option value="Istog">Istog</option>
-                  <option value="Klinë">Klinë</option>
-                  <option value="Fushë Kosovë">Fushë Kosovë</option>
-                </select>
+              <div class="hero-filter">
+                <img src="./assets/icons/location.svg" alt="" />
+                <div class="filter-inputs">
+                  <label for="qyteti">Qyteti</label>
+                  <select name="qyteti" id="qyteti">
+                    <option value="Prishtinë">Prishtinë</option>
+                    <option value="Prizren">Prizren</option>
+                    <option value="Pejë">Pejë</option>
+                    <option value="Gjakovë">Gjakovë</option>
+                    <option value="Mitrovicë">Mitrovicë</option>
+                    <option value="Gjilan">Gjilan</option>
+                    <option value="Ferizaj">Ferizaj</option>
+                    <option value="Podujevë">Podujevë</option>
+                    <option value="Vushtrri">Vushtrri</option>
+                    <option value="Suharekë">Suharekë</option>
+                    <option value="Rahovec">Rahovec</option>
+                    <option value="Malishevë">Malishevë</option>
+                    <option value="Drenas">Drenas</option>
+                    <option value="Lipjan">Lipjan</option>
+                    <option value="Kamenicë">Kamenicë</option>
+                    <option value="Viti">Viti</option>
+                    <option value="Skenderaj">Skenderaj</option>
+                    <option value="Deçan">Deçan</option>
+                    <option value="Istog">Istog</option>
+                    <option value="Klinë">Klinë</option>
+                    <option value="Fushë Kosovë">Fushë Kosovë</option>
+                  </select>
+                </div>
               </div>
-            </div>
-            <div class="hero-filter">
-              <img src="./assets/icons/calendar.svg" alt="Calendar icon" />
-              <div class="filter-inputs">
-                <label for="sherbimi">Sherbimi</label>
-                <input
-                  type="date"
-                  name="sherbimi"
-                  id="sherbimi"
-                  placeholder="Zgjidh ditën"
-                />
+              <div class="hero-filter">
+                <img src="./assets/icons/calendar.svg" alt="" />
+                <div class="filter-inputs">
+                  <label for="data">Data</label>
+                  <input type="date" name="data" id="data" />
+                </div>
               </div>
-            </div>
-            <button>Kërko</button>
+              <button type="submit">Kërko</button>
+            </form>
           </div>
         </div>
-        <div class="hero-image"></div>
       </section>
       <section class="services-container">
         <header>
@@ -199,12 +192,9 @@
               Gjej profesionistë për nevojat e shtëpisë tënde. Krahaso mundësitë
               dhe zgjidh shërbimin që të përshtatet.
             </p>
-            <a href="./index.html" class="btn-primary">
-              Shiko profesionistët
-            </a>
           </div>
         </article>
-        <article class="how-it-works-section" aria-labelledby="steps-title">
+        <article class="how-it-works-section">
           <header class="section-header">
             <h2 id="steps-title">Si funksionon procesi?</h2>
             <p>Ndiqi këta tre hapa për të gjetur shërbimin që të duhet.</p>
@@ -237,10 +227,6 @@
           </ol>
         </article>
       </section>
-      <!-- <section
-        class="services-overview-section"
-        aria-labelledby="services-title"
-      > -->
       <section class="top-rated-professionals-section">
         <header class="top-rated-professionals-header">
           <h2>Profesionistë të vlerësuar</h2>
@@ -435,13 +421,13 @@
           <p>&copy; 2026 Ndreqe</p>
           <div class="social-links">
             <a href="#" aria-label="Facebook">
-              <img src="./assets/icons/Facebook.svg" alt="Facebook" />
+              <img src="./assets/icons/facebook.svg" alt="Facebook" />
             </a>
             <a href="#" aria-label="Instagram">
-              <img src="./assets/icons/Instagram.svg" alt="Instagram" />
+              <img src="./assets/icons/instagram.svg" alt="Instagram" />
             </a>
             <a href="#" aria-label="LinkedIn">
-              <img src="./assets/icons/LinkedIn.svg" alt="LinkedIn" />
+              <img src="./assets/icons/linkedin.svg" alt="LinkedIn" />
             </a>
           </div>
         </div>
