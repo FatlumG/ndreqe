@@ -12,7 +12,7 @@
     <link rel="stylesheet" href="./css/base.css" />
     <link rel="stylesheet" href="./css/layout.css" />
     <link rel="stylesheet" href="./css/variables.css" />
-    <link rel="stylesheet" href="./css/pages/index.css" />
+    <link rel="stylesheet" href="./css/pages/landing/services.css" />
     <title>Ndreqe</title>
   </head>
   <body>
@@ -115,46 +115,76 @@
         </header>
         <div class="services-grid">
           <article>
-            <img src="./assets/icons/div.svg" alt="Foto e logos" />
+            <img src="./assets/icons/electricity.svg" alt="electricist icon" />
             <h2>Elektricist</h2>
             <p>Instalime, priza, ndricim dhe defekte elektrike.</p>
-            <a href="#">Shiko profesionistët</a>
-            <img src="./assets/icons/Frame.svg" alt="Shigjeta" />
+            <a href="#"
+              >Shiko profesionistët
+              <img
+                src="./assets/icons/arrow.svg"
+                alt="Shigjeta"
+                aria-hidden="true"
+            /></a>
           </article>
           <article>
-            <img src="./assets/icons/div (1).svg" alt="Foto e logos" />
+            <img src="./assets/icons/waterdrop.svg" alt="waterdrop icon" />
             <h2>Hidraulik</h2>
             <p>Rrjedhje uji, bojlerë, rubinetë dhe kanalizim.</p>
-            <a href="#">Shiko profesionistët</a>
-            <img src="./assets/icons/Frame.svg" alt="Shigjeta" />
+            <a href="#"
+              >Shiko profesionistët
+              <img
+                src="./assets/icons/arrow.svg"
+                alt="Shigjeta"
+                aria-hidden="true"
+            /></a>
           </article>
           <article>
-            <img src="./assets/icons/div (2).svg" alt="Foto e logos" />
+            <img src="./assets/icons/build.svg" alt="build icon" />
             <h2>Montues</h2>
             <p>Montim mobiljesh, rafte, dyer dhe riparime të vogla.</p>
-            <a href="#">Shiko profesionistët</a>
-            <img src="./assets/icons/Frame.svg" alt="Shigjeta" />
+            <a href="#"
+              >Shiko profesionistët
+              <img
+                src="./assets/icons/arrow.svg"
+                alt="Shigjeta"
+                aria-hidden="true"
+            /></a>
           </article>
           <article>
-            <img src="./assets/icons/div (3).svg" alt="Foto e logos" />
+            <img src="./assets/icons/star.svg" alt="clean icon" />
             <h2>Pastrim</h2>
             <p>Pastrim i rregullt ose i thellë për shtëpi dhe zyra.</p>
-            <a href="#">Shiko profesionistët</a>
-            <img src="./assets/icons/Frame.svg" alt="Shigjeta" />
+            <a href="#"
+              >Shiko profesionistët
+              <img
+                src="./assets/icons/arrow.svg"
+                alt="Shigjeta"
+                aria-hidden="true"
+            /></a>
           </article>
           <article>
-            <img src="./assets/icons/div (4).svg" alt="Foto e logos" />
+            <img src="./assets/icons/painting.svg" alt="painting icon" />
             <h2>Lyerje</h2>
             <p>Lyerje muresh, suvatim dhe rifreskim ambientesh.</p>
-            <a href="#">Shiko profesionistët</a>
-            <img src="./assets/icons/Frame.svg" alt="Shigjeta" />
+            <a href="#"
+              >Shiko profesionistët
+              <img
+                src="./assets/icons/arrow.svg"
+                alt="Shigjeta"
+                aria-hidden="true"
+            /></a>
           </article>
           <article>
-            <img src="./assets/icons/div (5).svg" alt="Foto e logos" />
+            <img src="./assets/icons/car.svg" alt="mechanic icon" />
             <h2>Mekanik</h2>
             <p>Servisim dhe riparim makine, edhe në vend.</p>
-            <a href="#">Shiko profesionistët</a>
-            <img src="./assets/icons/Frame.svg" alt="Shigjeta" />
+            <a href="#"
+              >Shiko profesionistët
+              <img
+                src="./assets/icons/arrow.svg"
+                alt="Shigjeta"
+                aria-hidden="true"
+            /></a>
           </article>
         </div>
       </section>
@@ -206,18 +236,23 @@
             </li>
           </ol>
         </article>
-        <!-- <section
+      </section>
+      <!-- <section
         class="services-overview-section"
         aria-labelledby="services-title"
       > -->
-        <section class="top-rated-professionals-section">
-          <header>
-            <h2>Profesionistë të vlerësuar</h2>
-            <a href="#">Shiko te gjithë</a>
-            <img src="./assets/icons/arrow.svg" alt="Arrow Icon" />
-          </header>
+      <section class="top-rated-professionals-section">
+        <header class="top-rated-professionals-header">
+          <h2>Profesionistë të vlerësuar</h2>
+          <a href="#">Shiko te gjithë</a>
+          <img src="./assets/icons/arrow.svg" alt="Arrow Icon" />
+        </header>
+        <div class="professional-cards">
           <div class="professional-card">
-            <img src="./assets/profesionisti.png" alt="Profesionisti Image" />
+            <img
+              src="./assets/images/electrician.jpeg"
+              alt="Profesionisti Image"
+            />
             <div class="professional-information">
               <h3>Arben Krasniqi</h3>
               <p>Elektricist - Prishtinë</p>
@@ -237,7 +272,7 @@
             </div>
           </div>
           <div class="professional-card">
-            <img src="./assets/profesionisti.png" alt="Profesionisti Image" />
+            <img src="./assets/images/cleaner.jpeg" alt="Profesionisti Image" />
             <div class="professional-information">
               <h3>Drita Berisha</h3>
               <p>Pastrim - Prizren</p>
@@ -257,7 +292,7 @@
             </div>
           </div>
           <div class="professional-card">
-            <img src="./assets/profesionisti.png" alt="Profesionisti Image" />
+            <img src="./assets/images/plumber.jpeg" alt="Profesionisti Image" />
             <div class="professional-information">
               <h3>Faton Gashi</h3>
               <p>Hidraulik - Pejë</p>
@@ -276,88 +311,126 @@
               <button>Rezervo</button>
             </div>
           </div>
-        </section>
-        <section class="features">
-          <div class="features-container">
-            <div class="feature">
-              <div class="feature-icon">
-                <i class="icon-shield"></i>
-              </div>
-              <h3>Profesionistë të verifikuar</h3>
-              <p>
-                Kontrollojmë dokumentet, përvojën dhe referencat e çdo
-                profesionisti para se të shfaqet në Ndreqe.
-              </p>
+        </div>
+      </section>
+      <section class="features">
+        <div class="features-container">
+          <div class="feature">
+            <div class="feature-icon">
+              <img src="./assets/icons/shield.svg" class="icon-shield" />
             </div>
-            <div class="feature">
-              <div class="feature-icon">
-                <i class="icon-tag"></i>
-              </div>
-              <h3>Çmime të qarta</h3>
-              <p>
-                E sheh çmimin para se të rezervosh. Pa kosto të fshehura dhe pa
-                surpriza në fund.
-              </p>
-            </div>
-            <div class="feature">
-              <div class="feature-icon">
-                <i class="icon-message-circle"></i>
-              </div>
-              <h3>Vlerësime të vërteta</h3>
-              <p>
-                Vetëm klientët që kanë rezervuar përmes Ndreqe mund të lënë
-                vlerësim.
-              </p>
-            </div>
+            <h3>Profesionistë të verifikuar</h3>
+            <p>
+              Kontrollojmë dokumentet, përvojën dhe referencat e çdo
+              profesionisti para se të shfaqet në Ndreqe.
+            </p>
           </div>
-        </section>
-        <section class="testimonials" aria-labelledby="testimonials-title">
-          <div class="container testimonials-container">
-            <h2 id="testimonials-title" class="visually-hidden">
-              Çfarë thonë klientët
-            </h2>
-            <figure class="testimonial-card">
+          <div class="feature">
+            <div class="feature-icon">
+              <img src="./assets/icons/tag.svg" class="icon-tag" />
+            </div>
+            <h3>Çmime të qarta</h3>
+            <p>
+              E sheh çmimin para se të rezervosh. Pa kosto të fshehura dhe pa
+              surpriza në fund.
+            </p>
+          </div>
+          <div class="feature">
+            <div class="feature-icon">
               <img
-                class="testimonial-quote-icon"
-                src="./assets/icons/quote.svg"
-                alt="Testimonial Icon"
-                width="28"
-                height="24"
+                src="./assets/icons/message-circle.svg"
+                class="icon-message-circle"
               />
-              <p>
-                Më doli rrjedhje uji të dielën në mbrëmje. Brenda një ore kisha
-                hidraulikun në derë, dhe çmimin e dija që më parë.
-              </p>
-              <figcaption class="testimonial-author">
-                <span class="testimonial-avatar" aria-hidden="true">VH</span>
-                <div class="testimonial-author-info">
-                  <span class="testimonial-author-name">Vjosa Hoxha</span>
-                  <span class="testimonial-author-city">Prishtinë</span>
-                </div>
-              </figcaption>
-            </figure>
-          </div>
-        </section>
-        <section class="professional-banner">
-          <div class="professional-banner-content">
-            <div class="professional-banner-text">
-              <h2>
-                Je profesionist? Merr më<br />
-                shumë klientë me Ndreqe.
-              </h2>
-
-              <p>Regjistrohu falas, cakto oraret dhe çmimet e tua.</p>
             </div>
-
-            <a href="#" class="professional-banner-button">
-              Bashkohu <span>→</span>
-            </a>
+            <h3>Vlerësime të vërteta</h3>
+            <p>
+              Vetëm klientët që kanë rezervuar përmes Ndreqe mund të lënë
+              vlerësim.
+            </p>
           </div>
-        </section>
+        </div>
+      </section>
+      <section class="testimonials" aria-labelledby="testimonials-title">
+        <div class="container testimonials-container">
+          <h2 id="testimonials-title" class="visually-hidden">
+            Çfarë thonë klientët
+          </h2>
+          <figure class="testimonial-card">
+            <img
+              class="testimonial-quote-icon"
+              src="./assets/icons/quote.svg"
+              alt="Testimonial Icon"
+              width="28"
+              height="24"
+            />
+            <p>
+              Më doli rrjedhje uji të dielën në mbrëmje. Brenda një ore kisha
+              hidraulikun në derë, dhe çmimin e dija që më parë.
+            </p>
+            <figcaption class="testimonial-author">
+              <span class="testimonial-avatar" aria-hidden="true">VH</span>
+              <div class="testimonial-author-info">
+                <span class="testimonial-author-name">Vjosa Hoxha</span>
+                <span class="testimonial-author-city">Prishtinë</span>
+              </div>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+      <section class="professional-banner">
+        <div class="professional-banner-content">
+          <div class="professional-banner-text">
+            <h2>
+              Je profesionist? Merr më<br />
+              shumë klientë me Ndreqe.
+            </h2>
+
+            <p>Regjistrohu falas, cakto oraret dhe çmimet e tua.</p>
+          </div>
+
+          <a href="#" class="professional-banner-button">
+            Bashkohu <span>→</span>
+          </a>
+        </div>
       </section>
     </main>
     <footer class="site-footer">
       <div class="footer-container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="./index.html" aria-label="Ndreqe - Ballina">
+              <img src="./assets/logos/logo.svg" alt="Ndreqe Logo" />
+            </a>
+            <p class="footer-tagline">
+              Profesionistë të besuar për shtëpinë tënde, në gjithë Kosovën.
+            </p>
+          </div>
+          <div>
+            <h3 class="footer-col-title">Kompania</h3>
+            <ul class="footer-links">
+              <li><a href="#">Rreth nesh</a></li>
+              <li><a href="#">Karriera</a></li>
+              <li><a href="#">Kontakt</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="footer-col-title">Shërbimet</h3>
+            <ul class="footer-links">
+              <li><a href="#">Elektricist</a></li>
+              <li><a href="#">Hidraulik</a></li>
+              <li><a href="#">Pastrim</a></li>
+              <li><a href="#">Lyerje</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="footer-col-title">Ndihma</h3>
+            <ul class="footer-links">
+              <li><a href="#">Pyetje të shpeshta</a></li>
+              <li><a href="#">Kushtet e përdorimit</a></li>
+              <li><a href="#">Privatësia</a></li>
+            </ul>
+          </div>
+        </div>
         <div class="footer-bottom">
           <p>&copy; 2026 Ndreqe</p>
           <div class="social-links">
