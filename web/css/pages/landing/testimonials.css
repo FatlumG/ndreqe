@@ -16,6 +16,11 @@
   border: 1px solid var(--color-line);
   border-radius: var(--radius-lg);
   box-shadow: var(--shadow);
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+.testimonial-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--color-periwinkle);
 }
 
 .testimonial-quote-icon {
@@ -49,6 +54,10 @@
   color: var(--color-indigo);
   background: var(--color-indigo-light);
   border-radius: var(--radius-full);
+  transition: transform 0.25s ease;
+}
+.testimonial-card:hover .testimonial-avatar {
+  transform: scale(1.08);
 }
 
 .testimonial-author-info {

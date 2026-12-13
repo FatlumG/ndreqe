@@ -18,6 +18,10 @@
   flex-direction: column;
   align-items: flex-start;
   text-align: left;
+  transition: transform 0.25s ease;
+}
+.feature:hover {
+  transform: translateY(-4px);
 }
 
 .feature-icon {
@@ -32,12 +36,22 @@
   font-size: 20px;
   margin-bottom: 20px;
   box-shadow: var(--shadow);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.feature:hover .feature-icon {
+  transform: scale(1.08);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
 }
 
 .feature-icon img,
 .feature-icon svg {
   width: 20px;
   height: 20px;
+  transition: transform 0.25s ease;
+}
+.feature:hover .feature-icon img,
+.feature:hover .feature-icon svg {
+  transform: scale(1.06);
 }
 
 .feature h3 {

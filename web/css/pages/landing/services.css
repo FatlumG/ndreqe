@@ -108,6 +108,7 @@
   width: 12px;
   height: 12px;
   align-self: center;
+  transition: transform 0.2s ease;
 }
 
 /* Hover effect */
@@ -120,6 +121,9 @@
 
 .services-grid article a:hover {
   color: var(--color-indigo-dark);
+}
+.services-grid article:hover img:last-child {
+  transform: translateX(3px);
 }
 
 /* ================= SI FUNKSIONON ================= */
@@ -153,6 +157,33 @@
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: var(--space-6);
   max-width: 720px;
+}
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.steps-list > * {
+  opacity: 0;
+  animation: fadeUp 0.6s ease forwards;
+}
+
+.steps-list > *:nth-child(1) {
+  animation-delay: 0.1s;
+}
+
+.steps-list > *:nth-child(2) {
+  animation-delay: 0.3s;
+}
+
+.steps-list > *:nth-child(3) {
+  animation-delay: 0.5s;
 }
 
 .step-number {

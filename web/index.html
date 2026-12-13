@@ -9,11 +9,14 @@
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="./css/pages/landing.css" />
+    <link rel="stylesheet" href="./css/base.css" />
+    <link rel="stylesheet" href="./css/layout.css" />
+    <link rel="stylesheet" href="./css/variables.css" />
+    <link rel="stylesheet" href="./css/pages/landing/services.css" />
     <title>Ndreqe</title>
   </head>
   <body>
-    <header class="site-header hero-header">
+    <header class="site-header">
       <div class="header-container">
         <div class="logo">
           <a href="./index.html" aria-label="Ndreqe - Ballina">
@@ -40,66 +43,70 @@
     </header>
     <main>
       <section class="hero-section">
-        <div class="hero-container">
-          <div class="hero-content">
-            <h1>Çfarë prishet, ndreqet.</h1>
-            <p>
-              Gjej profesionistë të verifikuar për shtëpinë tënde dhe rezervo në
-              pak minuta.
-            </p>
-            <form class="hero-filters" action="./mjeshtrit.html" method="get">
-              <div class="hero-filter">
-                <img src="./assets/icons/search.svg" alt="" />
-                <div class="filter-inputs">
-                  <label for="sherbimi">Shërbimi</label>
-                  <input
-                    type="text"
-                    name="sherbimi"
-                    id="sherbimi"
-                    placeholder="Çfarë të duhet?"
-                  />
-                </div>
+        <div class="hero-content">
+          <h1>Çfarë prishet, ndreqet.</h1>
+          <p>
+            Gjej profesionistë të verifikuar për shtëpinë tënde dhe rezervo në
+            pak minuta.
+          </p>
+          <div class="hero-filters">
+            <div class="hero-filter">
+              <img src="./assets/icons/search.svg" alt="Search icon" />
+              <div class="filter-inputs">
+                <label for="sherbimi">Sherbimi</label>
+                <input
+                  type="text"
+                  name="sherbimi"
+                  id="sherbimi"
+                  placeholder="Çfarë të duhet?"
+                />
               </div>
-              <div class="hero-filter">
-                <img src="./assets/icons/location.svg" alt="" />
-                <div class="filter-inputs">
-                  <label for="qyteti">Qyteti</label>
-                  <select name="qyteti" id="qyteti">
-                    <option value="Prishtinë">Prishtinë</option>
-                    <option value="Prizren">Prizren</option>
-                    <option value="Pejë">Pejë</option>
-                    <option value="Gjakovë">Gjakovë</option>
-                    <option value="Mitrovicë">Mitrovicë</option>
-                    <option value="Gjilan">Gjilan</option>
-                    <option value="Ferizaj">Ferizaj</option>
-                    <option value="Podujevë">Podujevë</option>
-                    <option value="Vushtrri">Vushtrri</option>
-                    <option value="Suharekë">Suharekë</option>
-                    <option value="Rahovec">Rahovec</option>
-                    <option value="Malishevë">Malishevë</option>
-                    <option value="Drenas">Drenas</option>
-                    <option value="Lipjan">Lipjan</option>
-                    <option value="Kamenicë">Kamenicë</option>
-                    <option value="Viti">Viti</option>
-                    <option value="Skenderaj">Skenderaj</option>
-                    <option value="Deçan">Deçan</option>
-                    <option value="Istog">Istog</option>
-                    <option value="Klinë">Klinë</option>
-                    <option value="Fushë Kosovë">Fushë Kosovë</option>
-                  </select>
-                </div>
+            </div>
+            <div class="hero-filter">
+              <img src="./assets/icons/location.svg" alt="Location icon" />
+              <div class="filter-inputs">
+                <label for="qyteti">Qyteti</label>
+                <select name="qyteti" id="qyteti">
+                  <option value="Prishtinë">Prishtinë</option>
+                  <option value="Prizren">Prizren</option>
+                  <option value="Pejë">Pejë</option>
+                  <option value="Gjakovë">Gjakovë</option>
+                  <option value="Mitrovicë">Mitrovicë</option>
+                  <option value="Gjilan">Gjilan</option>
+                  <option value="Ferizaj">Ferizaj</option>
+                  <option value="Podujevë">Podujevë</option>
+                  <option value="Vushtrri">Vushtrri</option>
+                  <option value="Suharekë">Suharekë</option>
+                  <option value="Rahovec">Rahovec</option>
+                  <option value="Malishevë">Malishevë</option>
+                  <option value="Drenas">Drenas</option>
+                  <option value="Lipjan">Lipjan</option>
+                  <option value="Kamenicë">Kamenicë</option>
+                  <option value="Viti">Viti</option>
+                  <option value="Skenderaj">Skenderaj</option>
+                  <option value="Deçan">Deçan</option>
+                  <option value="Istog">Istog</option>
+                  <option value="Klinë">Klinë</option>
+                  <option value="Fushë Kosovë">Fushë Kosovë</option>
+                </select>
               </div>
-              <div class="hero-filter">
-                <img src="./assets/icons/calendar.svg" alt="" />
-                <div class="filter-inputs">
-                  <label for="data">Data</label>
-                  <input type="date" name="data" id="data" />
-                </div>
+            </div>
+            <div class="hero-filter">
+              <img src="./assets/icons/calendar.svg" alt="Calendar icon" />
+              <div class="filter-inputs">
+                <label for="sherbimi">Sherbimi</label>
+                <input
+                  type="date"
+                  name="sherbimi"
+                  id="sherbimi"
+                  placeholder="Zgjidh ditën"
+                />
               </div>
-              <button type="submit">Kërko</button>
-            </form>
+            </div>
+            <button>Kërko</button>
           </div>
         </div>
+        <div class="hero-image"></div>
       </section>
       <section class="services-container">
         <header>
@@ -192,9 +199,12 @@
               Gjej profesionistë për nevojat e shtëpisë tënde. Krahaso mundësitë
               dhe zgjidh shërbimin që të përshtatet.
             </p>
+            <a href="./index.html" class="btn-primary">
+              Shiko profesionistët
+            </a>
           </div>
         </article>
-        <article class="how-it-works-section">
+        <article class="how-it-works-section" aria-labelledby="steps-title">
           <header class="section-header">
             <h2 id="steps-title">Si funksionon procesi?</h2>
             <p>Ndiqi këta tre hapa për të gjetur shërbimin që të duhet.</p>
@@ -226,19 +236,18 @@
             </li>
           </ol>
         </article>
-      </section>
-      <section class="top-rated-professionals-section">
-        <header class="top-rated-professionals-header">
-          <h2>Profesionistë të vlerësuar</h2>
-          <a href="#">Shiko te gjithë</a>
-          <img src="./assets/icons/arrow.svg" alt="Arrow Icon" />
-        </header>
-        <div class="professional-cards">
+        <!-- <section
+        class="services-overview-section"
+        aria-labelledby="services-title"
+      > -->
+        <section class="top-rated-professionals-section">
+          <header>
+            <h2>Profesionistë të vlerësuar</h2>
+            <a href="#">Shiko te gjithë</a>
+            <img src="./assets/icons/arrow.svg" alt="Arrow Icon" />
+          </header>
           <div class="professional-card">
-            <img
-              src="./assets/images/electrician.jpeg"
-              alt="Profesionisti Image"
-            />
+            <img src="./assets/profesionisti.png" alt="Profesionisti Image" />
             <div class="professional-information">
               <h3>Arben Krasniqi</h3>
               <p>Elektricist - Prishtinë</p>
@@ -258,7 +267,7 @@
             </div>
           </div>
           <div class="professional-card">
-            <img src="./assets/images/cleaner.jpeg" alt="Profesionisti Image" />
+            <img src="./assets/profesionisti.png" alt="Profesionisti Image" />
             <div class="professional-information">
               <h3>Drita Berisha</h3>
               <p>Pastrim - Prizren</p>
@@ -278,7 +287,7 @@
             </div>
           </div>
           <div class="professional-card">
-            <img src="./assets/images/plumber.jpeg" alt="Profesionisti Image" />
+            <img src="./assets/profesionisti.png" alt="Profesionisti Image" />
             <div class="professional-information">
               <h3>Faton Gashi</h3>
               <p>Hidraulik - Pejë</p>
@@ -297,87 +306,84 @@
               <button>Rezervo</button>
             </div>
           </div>
-        </div>
-      </section>
-      <section class="features">
-        <div class="features-container">
-          <div class="feature">
-            <div class="feature-icon">
-              <img src="./assets/icons/shield.svg" class="icon-shield" />
-            </div>
-            <h3>Profesionistë të verifikuar</h3>
-            <p>
-              Kontrollojmë dokumentet, përvojën dhe referencat e çdo
-              profesionisti para se të shfaqet në Ndreqe.
-            </p>
-          </div>
-          <div class="feature">
-            <div class="feature-icon">
-              <img src="./assets/icons/tag.svg" class="icon-tag" />
-            </div>
-            <h3>Çmime të qarta</h3>
-            <p>
-              E sheh çmimin para se të rezervosh. Pa kosto të fshehura dhe pa
-              surpriza në fund.
-            </p>
-          </div>
-          <div class="feature">
-            <div class="feature-icon">
-              <img
-                src="./assets/icons/message-circle.svg"
-                class="icon-message-circle"
-              />
-            </div>
-            <h3>Vlerësime të vërteta</h3>
-            <p>
-              Vetëm klientët që kanë rezervuar përmes Ndreqe mund të lënë
-              vlerësim.
-            </p>
-          </div>
-        </div>
-      </section>
-      <section class="testimonials" aria-labelledby="testimonials-title">
-        <div class="container testimonials-container">
-          <h2 id="testimonials-title" class="visually-hidden">
-            Çfarë thonë klientët
-          </h2>
-          <figure class="testimonial-card">
-            <img
-              class="testimonial-quote-icon"
-              src="./assets/icons/quote.svg"
-              alt="Testimonial Icon"
-              width="28"
-              height="24"
-            />
-            <p>
-              Më doli rrjedhje uji të dielën në mbrëmje. Brenda një ore kisha
-              hidraulikun në derë, dhe çmimin e dija që më parë.
-            </p>
-            <figcaption class="testimonial-author">
-              <span class="testimonial-avatar" aria-hidden="true">VH</span>
-              <div class="testimonial-author-info">
-                <span class="testimonial-author-name">Vjosa Hoxha</span>
-                <span class="testimonial-author-city">Prishtinë</span>
+        </section>
+        <section class="features">
+          <div class="features-container">
+            <div class="feature">
+              <div class="feature-icon">
+                <i class="icon-shield"></i>
               </div>
-            </figcaption>
-          </figure>
-        </div>
-      </section>
-      <section class="professional-banner">
-        <div class="professional-banner-content">
-          <div class="professional-banner-text">
-            <h2>
-              Je profesionist? Merr më<br />
-              shumë klientë me Ndreqe.
-            </h2>
-
-            <p>Regjistrohu falas, cakto oraret dhe çmimet e tua.</p>
+              <h3>Profesionistë të verifikuar</h3>
+              <p>
+                Kontrollojmë dokumentet, përvojën dhe referencat e çdo
+                profesionisti para se të shfaqet në Ndreqe.
+              </p>
+            </div>
+            <div class="feature">
+              <div class="feature-icon">
+                <i class="icon-tag"></i>
+              </div>
+              <h3>Çmime të qarta</h3>
+              <p>
+                E sheh çmimin para se të rezervosh. Pa kosto të fshehura dhe pa
+                surpriza në fund.
+              </p>
+            </div>
+            <div class="feature">
+              <div class="feature-icon">
+                <i class="icon-message-circle"></i>
+              </div>
+              <h3>Vlerësime të vërteta</h3>
+              <p>
+                Vetëm klientët që kanë rezervuar përmes Ndreqe mund të lënë
+                vlerësim.
+              </p>
+            </div>
           </div>
+        </section>
+        <section class="testimonials" aria-labelledby="testimonials-title">
+          <div class="container testimonials-container">
+            <h2 id="testimonials-title" class="visually-hidden">
+              Çfarë thonë klientët
+            </h2>
+            <figure class="testimonial-card">
+              <img
+                class="testimonial-quote-icon"
+                src="./assets/icons/quote.svg"
+                alt="Testimonial Icon"
+                width="28"
+                height="24"
+              />
+              <p>
+                Më doli rrjedhje uji të dielën në mbrëmje. Brenda një ore kisha
+                hidraulikun në derë, dhe çmimin e dija që më parë.
+              </p>
+              <figcaption class="testimonial-author">
+                <span class="testimonial-avatar" aria-hidden="true">VH</span>
+                <div class="testimonial-author-info">
+                  <span class="testimonial-author-name">Vjosa Hoxha</span>
+                  <span class="testimonial-author-city">Prishtinë</span>
+                </div>
+              </figcaption>
+            </figure>
+          </div>
+        </section>
+        <section class="professional-banner">
+          <div class="professional-banner-content">
+            <div class="professional-banner-text">
+              <h2>
+                Je profesionist? Merr më<br />
+                shumë klientë me Ndreqe.
+              </h2>
 
-          <a href="#" class="professional-banner-button">
-            Bashkohu <span>→</span>
-          </a>
-        </div>
+              <p>Regjistrohu falas, cakto oraret dhe çmimet e tua.</p>
+            </div>
+
+            <a href="#" class="professional-banner-button">
+              Bashkohu <span>→</span>
+            </a>
+          </div>
+        </section>
       </section>
     </main>
     <footer class="site-footer">
