@@ -1,3 +1,14 @@
+@keyframes heroFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
 .hero-section {
   min-height: 680px;
   display: flex;
@@ -23,6 +34,7 @@
 .hero-content h1 {
   font-size: var(--text-3xl);
   margin-bottom: var(--space-3);
+  animation: heroFadeIn 0.7s ease-out both;
 }
 
 .hero-content > p {
@@ -43,6 +55,7 @@
   border: 1px solid var(--color-line);
   border-radius: var(--radius-lg);
   box-shadow: var(--shadow);
+  animation: heroFadeIn 0.7s ease-out 0.2s both;
 }
 
 .hero-filters:focus-within {
