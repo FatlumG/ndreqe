@@ -1,5 +1,5 @@
 const form = document.querySelector(".booking-form form");
-const fields = form.querySelectorAll("input, select, textarea");
+const fields = form.querySelectorAll("input, select");
 const date = document.getElementById("data");
 
 form.noValidate = true;
@@ -25,10 +25,9 @@ form.addEventListener("submit", (e) => {
 
       const error = document.createElement("small");
       error.className = "error";
-      error.style.color = "red";
       error.textContent = isPastDate
-        ? "Date cannot be in the past."
-        : "This field is required.";
+        ? "Data nuk mund te jete ne te kaluaren."
+        : "Kjo fushe eshte e detyrueshme.";
 
       field.parentElement.appendChild(error);
     }
