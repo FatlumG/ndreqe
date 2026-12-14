@@ -265,3 +265,37 @@ main hr {
     display: none;
   }
 }
+
+.booking-step[hidden] {
+  display: none;
+}
+
+.steps li.completed {
+  color: var(--color-primary);
+  font-weight: 600;
+}
+
+.steps li.completed span {
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+  color: #ffffff;
+}
+
+.error {
+  display: block;
+  color: var(--color-error);
+  font-size: 12px;
+  margin-top: 6px;
+}
+
+.form-actions {
+  gap: 12px;
+}
+
+.btn-secondary {
+  padding: 10px 20px;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  background: #ffffff;
+  cursor: pointer;
+}

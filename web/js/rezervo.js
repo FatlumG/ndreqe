@@ -1,29 +1,134 @@
 const form = document.querySelector(".booking-form form");
+const steps = document.querySelectorAll(".booking-step");
+const stepIndicators = document.querySelectorAll(".steps li");
+
+const sherbimi = document.getElementById("sherbimi");
 const date = document.getElementById("data");
+const timeSlots = document.querySelector(".time-slots");
+const emri = document.getElementById("emri");
+const telefoni = document.getElementById("telefoni");
 
-let messageTimeout;
+let currentStep = 1;
 
-form.addEventListener("submit", (e) => {
-  e.preventDefault();
+const today = new Date();
+const localToday = [
+  today.getFullYear(),
+  String(today.getMonth() + 1).padStart(2, "0"),
+  String(today.getDate()).padStart(2, "0"),
+].join("-");
 
-  if (!form.checkValidity() || !date.value) {
-    form.reportValidity();
-    return;
+date.min = localToday;
+
+function showStep(step) {
+  currentStep = step;
+
+  steps.forEach((item) => {
+    item.hidden = Number(item.dataset.step) !== step;
+  });
+
+  stepIndicators.forEach((item) => {
+    const number = Number(item.dataset.step);
+
+    item.classList.toggle("active", number === step);
+    item.classList.toggle("completed", number < step);
+  });
+
+  document.querySelector(".booking-form h2").textContent = stepIndicators[
+    step - 1
+  ].textContent
+    .trim()
+    .replace(/^\d+\s*/, "");
+}
+
+function showError(group, message) {
+  group.querySelector(".error")?.remove();
+
+  const error = document.createElement("small");
+  error.className = "error";
+  error.textContent = message;
+
+  group.appendChild(error);
+  return false;
+}
+
+function validateStep1() {
+  let valid = true;
+
+  const serviceGroup = sherbimi.closest(".form-group");
+  const dateGroup = date.closest(".form-group");
+  const timeGroup = timeSlots.closest(".form-group");
+
+  form.querySelectorAll(".error").forEach((error) => error.remove());
+
+  if (!sherbimi.value) {
+    showError(serviceGroup, "Ju lutem zgjidhni shërbimin.");
+    valid = false;
   }
 
-  const formattedDate = new Intl.DateTimeFormat("sq-XK", {
-    day: "numeric",
-    month: "long",
-  }).format(new Date(`${date.value}T00:00:00`));
+  if (!date.value) {
+    showError(dateGroup, "Ju lutem zgjidhni datën.");
+    valid = false;
+  } else if (date.value < localToday) {
+    showError(dateGroup, "Data nuk mund të jetë në të kaluarën.");
+    valid = false;
+  }
 
-  form.querySelector(".success-message")?.remove();
-  clearTimeout(messageTimeout);
+  if (!timeSlots.querySelector(".selected")) {
+    showError(timeGroup, "Ju lutem zgjidhni orarin.");
+    valid = false;
+  }
 
-  const message = document.createElement("p");
-  message.className = "success-message";
-  message.textContent = `Rezervimi u konfirmua për ${formattedDate}.`;
+  return valid;
+}
 
-  form.appendChild(message);
+function validateStep2() {
+  let valid = true;
 
-  messageTimeout = setTimeout(() => message.remove(), 4000);
+  form.querySelectorAll(".error").forEach((error) => error.remove());
+
+  if (!emri.value.trim()) {
+    showError(emri.closest(".form-group"), "Ju lutem shkruani emrin.");
+    valid = false;
+  }
+
+  const phone = telefoni.value.replace(/[\s-]/g, "");
+
+  if (!/^(?:\+383|0)4\d{7}$/.test(phone)) {
+    showError(
+      telefoni.closest(".form-group"),
+      "Shkruani një numër valid (+383 ose 04X).",
+    );
+    valid = false;
+  }
+
+  return valid;
+}
+
+timeSlots.addEventListener("click", (e) => {
+  const button = e.target.closest("button");
+
+  if (!button || button.disabled) return;
+
+  timeSlots.querySelector(".selected")?.classList.remove("selected");
+  button.classList.add("selected");
+
+  timeSlots.closest(".form-group").querySelector(".error")?.remove();
 });
+
+document.getElementById("next-step").addEventListener("click", () => {
+  if (validateStep1()) showStep(2);
+});
+
+document.getElementById("previous-step").addEventListener("click", () => {
+  showStep(1);
+});
+
+document.getElementById("next-step-2").addEventListener("click", () => {
+  if (validateStep2()) showStep(3);
+});
+
+document.getElementById("previous-step-2").addEventListener("click", () => {
+  showStep(2);
+});
+
+showStep(1);
