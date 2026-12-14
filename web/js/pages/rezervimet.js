@@ -1,8 +1,5 @@
-
 $(document).ready(function () {
-
   $(".cancel-button").click(function () {
-
     // E gjejme rreshtin e rezervimit
     let row = $(this).closest("tr");
 
@@ -16,7 +13,7 @@ $(document).ready(function () {
 
     // Shfaqim mesazhin e anulimit
     $(".table-wrapper").before(
-      "<p class='cancel-message'>Rezervimi u anulua</p>"
+      "<p class='cancel-message'>Rezervimi u anulua</p>",
     );
 
     // Mesazhi largohet pas 3 sekondash
@@ -25,7 +22,5 @@ $(document).ready(function () {
         $(this).remove();
       });
     }, 3000);
-
   });
-
 });
