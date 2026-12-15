@@ -143,8 +143,34 @@
             </div>
 
             <div class="booking-step" data-step="3" hidden>
-              <h2>Konfirmimi</h2>
-              <p>Përmbledhja e rezervimit do të shtohet në pjesën e dytë.</p>
+              <div class="booking-review">
+                <p>
+                  <span>Shërbimi</span>
+                  <strong id="summary-service"></strong>
+                </p>
+                <p>
+                  <span>Çmimi</span>
+                  <strong id="summary-price"></strong>
+                </p>
+                <p>
+                  <span>Data</span>
+                  <strong id="summary-date"></strong>
+                </p>
+                <p>
+                  <span>Ora</span>
+                  <strong id="summary-time"></strong>
+                </p>
+                <p>
+                  <span>Emri</span>
+                  <strong id="summary-name"></strong>
+                </p>
+                <p>
+                  <span>Telefoni</span>
+                  <strong id="summary-phone"></strong>
+                </p>
+              </div>
+
+              <p class="success-message" hidden aria-live="polite"></p>
 
               <div class="form-actions">
                 <button
@@ -153,6 +179,10 @@
                   id="previous-step-2"
                 >
                   Mbrapa
+                </button>
+
+                <button type="button" class="btn-primary" id="confirm-booking">
+                  Konfirmo
                 </button>
               </div>
             </div>

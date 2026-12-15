@@ -8,7 +8,26 @@ const timeSlots = document.querySelector(".time-slots");
 const emri = document.getElementById("emri");
 const telefoni = document.getElementById("telefoni");
 
-let currentStep = 1;
+const confirmButton = document.getElementById("confirm-booking");
+const previousStep2 = document.getElementById("previous-step-2");
+const successMessage = document.querySelector(".success-message");
+
+const months = [
+  "janar",
+  "shkurt",
+  "mars",
+  "prill",
+  "maj",
+  "qershor",
+  "korrik",
+  "gusht",
+  "shtator",
+  "tetor",
+  "nëntor",
+  "dhjetor",
+];
+
+let messageTimeout;
 
 const today = new Date();
 const localToday = [
@@ -20,8 +39,6 @@ const localToday = [
 date.min = localToday;
 
 function showStep(step) {
-  currentStep = step;
-
   steps.forEach((item) => {
     item.hidden = Number(item.dataset.step) !== step;
   });
@@ -104,6 +121,55 @@ function validateStep2() {
   return valid;
 }
 
+function formatDate(value) {
+  const [year, month, day] = value.split("-").map(Number);
+
+  return `${day} ${months[month - 1]}`;
+}
+
+function updateSummary() {
+  const selectedService = sherbimi.options[sherbimi.selectedIndex];
+
+  const serviceName = selectedService.textContent.replace(
+    /\s*[–-]\s*\d+(?:[.,]\d+)?\s*€\s*$/,
+    "",
+  );
+
+  const selectedTime = timeSlots.querySelector(".selected");
+
+  document.getElementById("summary-service").textContent = serviceName;
+
+  document.getElementById("summary-price").textContent = `${sherbimi.value}€`;
+
+  document.getElementById("summary-date").textContent = formatDate(date.value);
+
+  document.getElementById("summary-time").textContent =
+    selectedTime.textContent.trim();
+
+  document.getElementById("summary-name").textContent = emri.value.trim();
+
+  document.getElementById("summary-phone").textContent = telefoni.value.trim();
+}
+
+function resetBooking() {
+  clearTimeout(messageTimeout);
+
+  form.reset();
+
+  timeSlots.querySelector(".selected")?.classList.remove("selected");
+  timeSlots.querySelector('[data-time="10:30"]')?.classList.add("selected");
+
+  form.querySelectorAll(".error").forEach((error) => error.remove());
+
+  successMessage.hidden = true;
+  successMessage.textContent = "";
+
+  confirmButton.disabled = false;
+  previousStep2.disabled = false;
+
+  showStep(1);
+}
+
 timeSlots.addEventListener("click", (e) => {
   const button = e.target.closest("button");
 
@@ -124,11 +190,29 @@ document.getElementById("previous-step").addEventListener("click", () => {
 });
 
 document.getElementById("next-step-2").addEventListener("click", () => {
-  if (validateStep2()) showStep(3);
+  if (validateStep2()) {
+    updateSummary();
+    showStep(3);
+  }
 });
 
-document.getElementById("previous-step-2").addEventListener("click", () => {
+previousStep2.addEventListener("click", () => {
   showStep(2);
+});
+
+confirmButton.addEventListener("click", () => {
+  const formattedDate = formatDate(date.value);
+
+  successMessage.textContent = `Rezervimi u konfirmua për ${formattedDate}.`;
+
+  successMessage.hidden = false;
+
+  confirmButton.disabled = true;
+  previousStep2.disabled = true;
+
+  messageTimeout = setTimeout(() => {
+    resetBooking();
+  }, 4000);
 });
 
 showStep(1);
