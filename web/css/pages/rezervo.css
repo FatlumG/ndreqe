@@ -265,3 +265,76 @@ main hr {
     display: none;
   }
 }
+
+.booking-step[hidden] {
+  display: none;
+}
+
+.steps li.completed {
+  color: var(--color-primary);
+  font-weight: 600;
+}
+
+.steps li.completed span {
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+  color: #ffffff;
+}
+
+.error {
+  display: block;
+  color: var(--color-error);
+  font-size: 12px;
+  margin-top: 6px;
+}
+
+.form-actions {
+  gap: 12px;
+}
+
+.btn-secondary {
+  padding: 10px 20px;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  background: #ffffff;
+  cursor: pointer;
+}
+
+/* Booking summary */
+.booking-review {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 20px 0;
+}
+
+.booking-review p {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.booking-review span {
+  color: #6b7280;
+}
+
+.booking-review strong {
+  color: #161537;
+  text-align: right;
+}
+
+/* Success message */
+.success-message {
+  padding: 12px 16px;
+  margin-bottom: 16px;
+  color: #166534;
+  background-color: #dcfce7;
+  border-radius: 8px;
+  font-weight: 500;
+}
+
+.success-message[hidden] {
+  display: none;
+}

@@ -14,35 +14,34 @@
   </head>
   <body>
     <header class="site-header">
-      <div class="header-container">
-        <div class="logo">
-          <a href="./index.html" aria-label="Ndreqe - Ballina">
-            <img src="./assets/logos/logo.svg" alt="Ndreqe Logo" />
-          </a>
-          <h1>Ndreqe</h1>
-        </div>
-        <nav class="main-nav">
-          <ul>
-            <li><a href="./index.html">Shërbimet</a></li>
-            <li>
-              <a href="./si-funksionon.html" aria-current="page">
-                Si funksionon
-              </a>
-            </li>
-            <li><a href="#">Për profesionistët</a></li>
-          </ul>
-        </nav>
-        <div class="header-actions">
-          <a href="#" class="btn-login">Kyçu</a>
-          <a href="./index.html" class="btn-primary">Rezervo</a>
-        </div>
+      <div class="logo">
+        <a href="./index.html" aria-label="Ndreqe - Ballina">
+          <img src="./assets/logos/logo.svg" alt="Ndreqe Logo" />
+        </a>
+        <h1>Ndreqe</h1>
+      </div>
+      <nav class="main-nav">
+        <ul>
+          <li><a href="./index.html">Shërbimet</a></li>
+          <li>
+            <a href="./si-funksionon.html" aria-current="page">
+              Si funksionon
+            </a>
+          </li>
+          <li><a href="#">Për profesionistët</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a href="#" class="btn-login">Kyçu</a>
+        <a href="./index.html" class="btn-primary">Rezervo</a>
       </div>
     </header>
     <main>
       <section class="page-hero">
         <div class="reservations-container">
           <p class="breadcrumb">
-            <a href="./index.html">Ballina</a> / <span>Rezervimet e mia</span>
+            <a href="./index.html">Ballina</a> /
+            <span>Rezervimet e mia</span>
           </p>
           <h2>Rezervimet e mia</h2>
           <p class="hero-text">
@@ -54,15 +53,15 @@
         <section class="stats-grid">
           <div class="stat-card">
             <p class="stat-label">Të ardhshme</p>
-            <p class="stat-number">2</p>
+            <p class="stat-number" id="statUpcoming">0</p>
           </div>
           <div class="stat-card">
             <p class="stat-label">Të kryera</p>
-            <p class="stat-number">5</p>
+            <p class="stat-number" id="statDone">0</p>
           </div>
           <div class="stat-card">
             <p class="stat-label">Të anuluara</p>
-            <p class="stat-number">1</p>
+            <p class="stat-number" id="statCancelled">0</p>
           </div>
         </section>
         <section class="filters-row">
@@ -71,16 +70,36 @@
             role="group"
             aria-label="Filtro rezervimet"
           >
-            <button type="button" class="tab-button" aria-pressed="true">
+            <button
+              type="button"
+              class="tab-button"
+              data-status="all"
+              aria-pressed="true"
+            >
               Të gjitha
             </button>
-            <button type="button" class="tab-button" aria-pressed="false">
+            <button
+              type="button"
+              class="tab-button"
+              data-status="upcoming"
+              aria-pressed="false"
+            >
               Të ardhshme
             </button>
-            <button type="button" class="tab-button" aria-pressed="false">
+            <button
+              type="button"
+              class="tab-button"
+              data-status="completed"
+              aria-pressed="false"
+            >
               Të kryera
             </button>
-            <button type="button" class="tab-button" aria-pressed="false">
+            <button
+              type="button"
+              class="tab-button"
+              data-status="cancelled"
+              aria-pressed="false"
+            >
               Të anuluara
             </button>
           </div>
@@ -108,89 +127,15 @@
                 <th>Veprimet</th>
               </tr>
             </thead>
-            <tbody>
-              <tr>
-                <td>#ND-20418</td>
-                <td><span class="master-avatar">AK</span>Arben Krasniqi</td>
-                <td>Riparim i rrjedhjes</td>
-                <td>15.01.2027</td>
-                <td>14:30</td>
-                <td>20€</td>
-                <td>
-                  <span class="status-badge status-confirmed"
-                    >● Konfirmuar</span
-                  >
-                </td>
-                <td>
-                  <button type="button" class="action-button">Detajet</button>
-                  <button type="button" class="action-button cancel-button">
-                    Anulo
-                  </button>
-                </td>
-              </tr>
-              <tr>
-                <td>#ND-20402</td>
-                <td><span class="master-avatar">DB</span>Driton Berisha</td>
-                <td>Ndërrim prize</td>
-                <td>18.01.2027</td>
-                <td>10:00</td>
-                <td>20€</td>
-                <td>
-                  <span class="status-badge status-pending">● Në pritje</span>
-                </td>
-                <td>
-                  <button type="button" class="action-button">Detajet</button>
-                  <button type="button" class="action-button cancel-button">
-                    Anulo
-                  </button>
-                </td>
-              </tr>
-              <tr>
-                <td>#ND-20377</td>
-                <td><span class="master-avatar">VH</span>Vjosa Hoxha</td>
-                <td>Pastrim apartamenti</td>
-                <td>15.10.2026</td>
-                <td>09:00</td>
-                <td>25€</td>
-                <td><span class="status-badge status-done">● E kryer</span></td>
-                <td>
-                  <button type="button" class="action-button">Detajet</button>
-                  <button type="button" class="action-button review-button">
-                    Lër vlerësim
-                  </button>
-                </td>
-              </tr>
-              <tr>
-                <td>#ND-20351</td>
-                <td><span class="master-avatar">BG</span>Blerim Gashi</td>
-                <td>Montim rafti</td>
-                <td>10.10.2026</td>
-                <td>16:00</td>
-                <td>18€</td>
-                <td><span class="status-badge status-done">● E kryer</span></td>
-                <td>
-                  <button type="button" class="action-button">Detajet</button>
-                  <span class="rated">Vlerësuar ★ 5</span>
-                </td>
-              </tr>
-              <tr>
-                <td>#ND-20330</td>
-                <td><span class="master-avatar">AK</span>Arben Krasniqi</td>
-                <td>Ndërrim rubineti</td>
-                <td>02.10.2026</td>
-                <td>12:00</td>
-                <td>15€</td>
-                <td>
-                  <span class="status-badge status-cancelled">● E anuluar</span>
-                </td>
-                <td>
-                  <button type="button" class="action-button">Detajet</button>
-                </td>
-              </tr>
+            <tbody id="bookingsBody">
+              <!-- Rezervimet shfaqen përmes JavaScript-it -->
             </tbody>
           </table>
         </section>
-        <p class="table-total">Gjithsej të shpenzuara: 98€</p>
+        <p class="table-total">
+          Gjithsej të shpenzuara:
+          <span id="totalSpent">0€</span>
+        </p>
       </div>
     </main>
     <footer class="site-footer">
@@ -240,12 +185,13 @@
               <img src="./assets/icons/instagram.svg" alt="Instagram" />
             </a>
             <a href="#" aria-label="LinkedIn">
-              <img src="./assets/icons/linkedIn.svg" alt="LinkedIn" />
+              <img src="./assets/icons/linkedin.svg" alt="LinkedIn" />
             </a>
           </div>
         </div>
       </div>
     </footer>
     <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="./js/pages/booking-tabs-stats.js"></script>
   </body>
 </html>
