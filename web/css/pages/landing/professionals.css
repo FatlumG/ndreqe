@@ -35,7 +35,9 @@
   border: 1px solid var(--color-line);
   border-radius: 24px;
   padding: 20px;
-  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
 }
 .professional-card:hover {
   transform: translateY(-5px);

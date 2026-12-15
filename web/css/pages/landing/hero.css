@@ -21,7 +21,6 @@
   animation: heroFadeIn 0.55s ease both;
 }
 
-
 .hero-content h1 {
   font-size: var(--text-3xl);
   margin-bottom: var(--space-3);
@@ -124,8 +123,9 @@
   border: 0;
   border-radius: var(--radius-full);
   cursor: pointer;
-  transition: background-color var(--transition), transform 0.2s ease;
-
+  transition:
+    background-color var(--transition),
+    transform 0.2s ease;
 }
 
 .hero-filters button:hover {
