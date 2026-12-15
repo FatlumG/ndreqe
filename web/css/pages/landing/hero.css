@@ -1,14 +1,3 @@
-@keyframes heroFadeIn {
-  from {
-    opacity: 0;
-    transform: translateY(16px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
 .hero-section {
   min-height: 680px;
   display: flex;
@@ -35,6 +24,17 @@
   font-size: var(--text-3xl);
   margin-bottom: var(--space-3);
   animation: heroFadeIn 0.7s ease-out both;
+}
+
+@keyframes heroFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 .hero-content > p {
@@ -131,8 +131,6 @@
 .hero-filters button:hover {
   background: var(--color-indigo-dark);
 }
-
-/* ================= RESPONSIVE ================= */
 
 @media (max-width: 900px) {
   .hero-section {
