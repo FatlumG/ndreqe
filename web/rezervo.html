@@ -46,51 +46,145 @@
         <h1>Rezervo mjeshtrin</h1>
       </header>
       <ol class="steps">
-        <li class="active"><span>1</span> Shërbimi dhe orari</li>
-        <li><span>2</span> Të dhënat e tua</li>
-        <li><span>3</span> Konfirmimi</li>
+        <li class="active" data-step="1"><span>1</span> Shërbimi dhe orari</li>
+        <li data-step="2"><span>2</span> Të dhënat e tua</li>
+        <li data-step="3"><span>3</span> Konfirmimi</li>
       </ol>
       <div class="booking-container">
         <section class="booking-form">
           <h2>Shërbimi dhe orari</h2>
-          <form>
-            <div class="form-group">
-              <label for="sherbimi">Shërbimi</label>
-              <select id="sherbimi" name="sherbimi">
-                <option value="15" selected>Ndërrim rubineti – 15€</option>
-              </select>
-            </div>
-            <div class="form-group">
-              <label for="data">Data</label>
-              <input type="date" id="data" name="data" value="2026-10-22" />
-            </div>
-            <div class="form-group">
-              <label>Ora</label>
-              <div class="time-slots">
-                <button type="button">09:00</button>
-                <button type="button" class="selected">10:30</button>
-                <button type="button" disabled>12:00</button>
-                <button type="button">14:30</button>
-                <button type="button">16:00</button>
+
+          <form novalidate>
+            <div class="booking-step" data-step="1">
+              <div class="form-group">
+                <label for="sherbimi">Shërbimi</label>
+                <select id="sherbimi" name="sherbimi" required>
+                  <option value="15" selected>Ndërrim rubineti – 15€</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="data">Data</label>
+                <input type="date" id="data" name="data" required />
+              </div>
+
+              <div class="form-group">
+                <label>Ora</label>
+                <div class="time-slots">
+                  <button type="button" data-time="09:00">09:00</button>
+                  <button type="button" data-time="10:30" class="selected">
+                    10:30
+                  </button>
+                  <button type="button" data-time="12:00" disabled>
+                    12:00
+                  </button>
+                  <button type="button" data-time="14:30">14:30</button>
+                  <button type="button" data-time="16:00">16:00</button>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="pershkrimi">Përshkruaj problemin</label>
+                <textarea
+                  id="pershkrimi"
+                  name="pershkrimi"
+                  rows="4"
+                  maxlength="300"
+                  placeholder="p.sh. Rubineti i kuzhinës pikon edhe kur është i mbyllur."
+                ></textarea>
+                <div class="helper-text">
+                  <span>Sa më shumë detaje, aq më i saktë çmimi.</span>
+                  <span>0 / 300</span>
+                </div>
+              </div>
+
+              <hr />
+
+              <div class="form-actions">
+                <button type="button" class="btn-primary" id="next-step">
+                  Vazhdo
+                </button>
               </div>
             </div>
-            <div class="form-group">
-              <label for="pershkrimi">Përshkruaj problemin</label>
-              <textarea
-                id="pershkrimi"
-                name="pershkrimi"
-                rows="4"
-                maxlength="300"
-                placeholder="p.sh. Rubineti i kuzhinës pikon edhe kur është i mbyllur."
-              ></textarea>
-              <div class="helper-text">
-                <span>Sa më shumë detaje, aq më i saktë çmimi.</span>
-                <span>0 / 300</span>
+
+            <div class="booking-step" data-step="2" hidden>
+              <div class="form-group">
+                <label for="emri">Emri dhe mbiemri</label>
+                <input
+                  type="text"
+                  id="emri"
+                  name="emri"
+                  placeholder="Shkruaj emrin dhe mbiemrin"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="telefoni">Numri i telefonit</label>
+                <input
+                  type="tel"
+                  id="telefoni"
+                  name="telefoni"
+                  placeholder="+383 4X XXX XXX ose 04X XXX XXX"
+                  required
+                />
+              </div>
+
+              <hr />
+
+              <div class="form-actions">
+                <button type="button" class="btn-secondary" id="previous-step">
+                  Mbrapa
+                </button>
+                <button type="button" class="btn-primary" id="next-step-2">
+                  Vazhdo
+                </button>
               </div>
             </div>
-            <hr />
-            <div class="form-actions">
-              <button type="submit" class="btn-primary">Vazhdo</button>
+
+            <div class="booking-step" data-step="3" hidden>
+              <div class="booking-review">
+                <p>
+                  <span>Shërbimi</span>
+                  <strong id="summary-service"></strong>
+                </p>
+                <p>
+                  <span>Çmimi</span>
+                  <strong id="summary-price"></strong>
+                </p>
+                <p>
+                  <span>Data</span>
+                  <strong id="summary-date"></strong>
+                </p>
+                <p>
+                  <span>Ora</span>
+                  <strong id="summary-time"></strong>
+                </p>
+                <p>
+                  <span>Emri</span>
+                  <strong id="summary-name"></strong>
+                </p>
+                <p>
+                  <span>Telefoni</span>
+                  <strong id="summary-phone"></strong>
+                </p>
+              </div>
+
+              <p class="success-message" hidden aria-live="polite"></p>
+
+              <div class="form-actions">
+                <button
+                  type="button"
+                  class="btn-secondary"
+                  id="previous-step-2"
+                >
+                  Mbrapa
+                </button>
+
+                <button type="button" class="btn-primary" id="confirm-booking">
+                  Konfirmo
+                </button>
+              </div>
             </div>
           </form>
         </section>
@@ -174,5 +268,6 @@
       </div>
     </footer>
     <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="./js/rezervo.js"></script>
   </body>
 </html>
