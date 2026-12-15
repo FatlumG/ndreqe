@@ -518,6 +518,10 @@
   background: var(--primary-light);
 }
 
+.load-more[hidden] {
+  display: none;
+}
+
 /* ================= EMPTY STATE ================= */
 
 .empty-state {
