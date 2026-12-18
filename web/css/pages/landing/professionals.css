@@ -150,7 +150,7 @@
   font-size: 15px;
   font-weight: 600;
   cursor: pointer;
-  transition: background-color var(--transition) transform 0.2s ease;
+  transition: background-color var(--transition), transform 0.2s ease;
 }
 
 .professional-booking-information button:hover {
