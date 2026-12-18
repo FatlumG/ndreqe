@@ -610,3 +610,116 @@
     grid-template-columns: 1fr;
   }
 }
+
+/* Header and footer styles for the Mjeshtrit page, including navigation, layout and responsive design */
+.site-header .navbar {
+  max-width: var(--container-width);
+  min-height: var(--header-height);
+  margin: 0 auto;
+  padding: 16px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.site-header .navbar .logo img {
+  height: 40px;
+  width: auto;
+}
+
+.site-header .nav-links {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.site-header .nav-links a {
+  color: var(--color-ink);
+  font-weight: 500;
+}
+
+.site-header .nav-links a:hover,
+.site-header .nav-links a.active {
+  color: var(--color-indigo);
+}
+
+.site-header .nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+/* Footer */
+.site-footer .footer-container {
+  max-width: var(--container-width);
+  margin: 0 auto;
+  padding: 48px 24px;
+  display: grid;
+  grid-template-columns: 1.5fr repeat(3, 1fr);
+  gap: 24px;
+}
+
+.site-footer .footer-brand img {
+  height: 40px;
+  width: auto;
+  margin-bottom: 16px;
+}
+
+.site-footer .footer-column h2 {
+  font-size: var(--text-lg);
+  margin-bottom: 16px;
+}
+
+.site-footer .footer-column ul {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.site-footer .footer-column a {
+  color: var(--color-muted);
+  font-size: var(--text-sm);
+}
+
+.site-footer .footer-column a:hover {
+  color: var(--color-indigo);
+}
+
+.site-footer .footer-bottom {
+  max-width: var(--container-width);
+  margin: 0 auto;
+  padding: 16px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1px solid var(--color-line);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .site-header .navbar {
+    flex-wrap: wrap;
+  }
+
+  .site-header .nav-links {
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+
+  .site-footer .footer-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .site-footer .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .site-footer .footer-container {
+    grid-template-columns: 1fr;
+  }
+}
