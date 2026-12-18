@@ -571,3 +571,29 @@
     justify-content: flex-end;
   }
 }
+
+/* Fsheh rrethin standard të radio button-it */
+.dita input,
+.orari input {
+  display: none;
+}
+
+/* Kur selektohet një ditë (ngjyrë vjollcë me tekst të bardhë) */
+.dita:has(input:checked) {
+  background: #5b4cf0;
+  color: white;
+  border-color: #5b4cf0;
+}
+
+/* Kur selektohet një orë (ngjyrë vjollcë e hapur) */
+.orari:has(input:checked) {
+  background: #f0eeff;
+  color: #5b4cf0;
+  border-color: #5b4cf0;
+}
+
+/* Kur ora është e zënë (disabled) */
+.orari:has(input:disabled) {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
