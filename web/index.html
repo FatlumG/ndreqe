@@ -88,8 +88,20 @@
                   <input type="date" name="data" id="data" />
                 </div>
               </div>
-              <button type="submit">Kërko</button>
+              <button type="button" id="kerko-btn">Kërko</button>
             </form>
+            <p
+              id="mesazhi-gabimit"
+              style="
+                color: var(--color-error);
+                display: none;
+                font-size: 13px;
+                margin-top: 8px;
+                padding-left: 20px;
+              "
+            >
+              Ju lutem shkruani një shërbim!
+            </p>
           </div>
         </div>
       </section>
@@ -227,10 +239,7 @@
         </header>
         <div class="professional-cards">
           <div class="professional-card">
-            <img
-              src="./assets/images/electrician.jpeg"
-              alt="Profesionisti Image"
-            />
+            <img src="./assets/profesionisti.png" alt="Profesionisti Image" />
             <div class="professional-information">
               <h3>Arben Krasniqi</h3>
               <p>Elektricist - Prishtinë</p>
@@ -250,7 +259,7 @@
             </div>
           </div>
           <div class="professional-card">
-            <img src="./assets/images/cleaner.jpeg" alt="Profesionisti Image" />
+            <img src="./assets/profesionisti.png" alt="Profesionisti Image" />
             <div class="professional-information">
               <h3>Drita Berisha</h3>
               <p>Pastrim - Prizren</p>
@@ -270,7 +279,7 @@
             </div>
           </div>
           <div class="professional-card">
-            <img src="./assets/images/plumber.jpeg" alt="Profesionisti Image" />
+            <img src="./assets/profesionisti.png" alt="Profesionisti Image" />
             <div class="professional-information">
               <h3>Faton Gashi</h3>
               <p>Hidraulik - Pejë</p>
@@ -426,5 +435,6 @@
       </div>
     </footer>
     <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="./js/hero.js"></script>
   </body>
 </html>

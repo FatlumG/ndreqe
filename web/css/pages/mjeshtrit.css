@@ -518,6 +518,10 @@
   background: var(--primary-light);
 }
 
+.load-more[hidden] {
+  display: none;
+}
+
 /* ================= EMPTY STATE ================= */
 
 .empty-state {
@@ -610,6 +614,7 @@
     grid-template-columns: 1fr;
   }
 }
+
 
 /* Header and footer styles for the Mjeshtrit page, including navigation, layout and responsive design */
 .site-header .navbar {
