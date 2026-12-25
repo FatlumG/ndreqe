@@ -266,3 +266,28 @@
     margin-top: var(--space-5);
   }
 }
+/* HEADER NAVIGATION - MJESHTRIT */
+.site-header .nav-links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: var(--space-5);
+  margin: 0;
+  padding: 0;
+}
+
+.site-header .nav-links a {
+  display: inline-block;
+  color: var(--color-ink);
+  font-size: var(--text-sm);
+  font-weight: 500;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color 0.2s ease;
+}
+
+.site-header .nav-links a:hover,
+.site-header .nav-links a.active {
+  color: var(--color-indigo);
+}
