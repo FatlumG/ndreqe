@@ -1,7 +1,7 @@
 .top-rated-professionals-section {
   max-width: var(--container-width);
   margin: 50px auto;
-  padding: var(--space-5) var(--space-6);
+  padding: var(--space-5) var(--space-4);
 }
 
 .top-rated-professionals-header {
@@ -150,7 +150,9 @@
   font-size: 15px;
   font-weight: 600;
   cursor: pointer;
-  transition: background-color var(--transition) transform 0.2s ease;
+  transition:
+    background-color var(--transition),
+    transform 0.2s ease;
 }
 
 .professional-booking-information button:hover {
@@ -218,5 +220,58 @@
 
   .professional-banner-text h2 br {
     display: none;
+  }
+}
+
+/* Tablet */
+@media (min-width: 701px) and (max-width: 1024px) {
+  .professional-card {
+    padding: var(--space-3);
+  }
+
+  .professional-card > img {
+    height: 180px;
+    object-position: top;
+  }
+
+  .professional-information {
+    grid-template-columns: 1fr;
+    justify-items: start;
+  }
+
+  .professional-information h3:first-of-type,
+  .professional-information h3:last-of-type,
+  .professional-information p,
+  .professional-information span {
+    grid-column: 1;
+    grid-row: auto;
+  }
+
+  .professional-booking-information button {
+    padding: 10px 16px;
+  }
+}
+
+/* Phone */
+@media (max-width: 700px) {
+  .top-rated-professionals-section {
+    margin: 0 auto;
+  }
+
+  .top-rated-professionals-header h2 {
+    font-size: var(--text-xl);
+  }
+
+  .top-rated-professionals-header a {
+    font-size: var(--text-sm);
+    white-space: nowrap;
+  }
+
+  .professional-cards {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .professional-card {
+    padding: var(--space-3);
   }
 }

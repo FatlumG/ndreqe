@@ -49,7 +49,7 @@
             </p>
             <form class="hero-filters" action="./mjeshtrit.html" method="get">
               <div class="hero-filter">
-                <img src="./assets/icons/search.svg" alt="" />
+                <img src="./assets/icons/search.svg" alt="search icon" />
                 <div class="filter-inputs">
                   <label for="sherbimi">Shërbimi</label>
                   <input
@@ -61,10 +61,11 @@
                 </div>
               </div>
               <div class="hero-filter">
-                <img src="./assets/icons/location.svg" alt="" />
+                <img src="./assets/icons/location.svg" alt="location icon" />
                 <div class="filter-inputs">
                   <label for="qyteti">Qyteti</label>
                   <select name="qyteti" id="qyteti">
+                    <option value="">Të gjitha qytetet</option>
                     <option value="Prishtinë">Prishtinë</option>
                     <option value="Prizren">Prizren</option>
                     <option value="Pejë">Pejë</option>
@@ -90,26 +91,15 @@
                 </div>
               </div>
               <div class="hero-filter">
-                <img src="./assets/icons/calendar.svg" alt="" />
+                <img src="./assets/icons/calendar.svg" alt="calendar icon" />
                 <div class="filter-inputs">
                   <label for="data">Data</label>
                   <input type="date" name="data" id="data" />
                 </div>
               </div>
-              <button type="button" id="kerko-btn">Kërko</button>
+              <button type="submit" id="kerko-btn">Kërko</button>
             </form>
-            <p
-              id="mesazhi-gabimit"
-              style="
-                color: var(--color-error);
-                display: none;
-                font-size: 13px;
-                margin-top: 8px;
-                padding-left: 20px;
-              "
-            >
-              Ju lutem shkruani një shërbim!
-            </p>
+            <p id="mesazhi-gabimit">Ju lutem shkruani një shërbim!</p>
           </div>
         </div>
       </section>
@@ -123,11 +113,11 @@
             <img src="./assets/icons/electricity.svg" alt="electricist icon" />
             <h2>Elektricist</h2>
             <p>Instalime, priza, ndricim dhe defekte elektrike.</p>
-            <a href="#"
+            <a href="./mjeshtrit.html"
               >Shiko profesionistët
               <img
                 src="./assets/icons/arrow.svg"
-                alt="Shigjeta"
+                alt="arrow icon"
                 aria-hidden="true"
             /></a>
           </article>
@@ -135,11 +125,11 @@
             <img src="./assets/icons/waterdrop.svg" alt="waterdrop icon" />
             <h2>Hidraulik</h2>
             <p>Rrjedhje uji, bojlerë, rubinetë dhe kanalizim.</p>
-            <a href="#"
+            <a href="./mjeshtrit.html"
               >Shiko profesionistët
               <img
                 src="./assets/icons/arrow.svg"
-                alt="Shigjeta"
+                alt="arrow icon"
                 aria-hidden="true"
             /></a>
           </article>
@@ -147,11 +137,11 @@
             <img src="./assets/icons/build.svg" alt="build icon" />
             <h2>Montues</h2>
             <p>Montim mobiljesh, rafte, dyer dhe riparime të vogla.</p>
-            <a href="#"
+            <a href="./mjeshtrit.html"
               >Shiko profesionistët
               <img
                 src="./assets/icons/arrow.svg"
-                alt="Shigjeta"
+                alt="arrow icon"
                 aria-hidden="true"
             /></a>
           </article>
@@ -159,11 +149,11 @@
             <img src="./assets/icons/star.svg" alt="clean icon" />
             <h2>Pastrim</h2>
             <p>Pastrim i rregullt ose i thellë për shtëpi dhe zyra.</p>
-            <a href="#"
+            <a href="./mjeshtrit.html"
               >Shiko profesionistët
               <img
                 src="./assets/icons/arrow.svg"
-                alt="Shigjeta"
+                alt="arrow icon"
                 aria-hidden="true"
             /></a>
           </article>
@@ -171,11 +161,11 @@
             <img src="./assets/icons/painting.svg" alt="painting icon" />
             <h2>Lyerje</h2>
             <p>Lyerje muresh, suvatim dhe rifreskim ambientesh.</p>
-            <a href="#"
+            <a href="./mjeshtrit.html"
               >Shiko profesionistët
               <img
                 src="./assets/icons/arrow.svg"
-                alt="Shigjeta"
+                alt="arrow icon"
                 aria-hidden="true"
             /></a>
           </article>
@@ -183,11 +173,11 @@
             <img src="./assets/icons/car.svg" alt="mechanic icon" />
             <h2>Mekanik</h2>
             <p>Servisim dhe riparim makine, edhe në vend.</p>
-            <a href="#"
+            <a href="./mjeshtrit.html"
               >Shiko profesionistët
               <img
                 src="./assets/icons/arrow.svg"
-                alt="Shigjeta"
+                alt="arrow icon"
                 aria-hidden="true"
             /></a>
           </article>
@@ -243,20 +233,23 @@
         <header class="top-rated-professionals-header">
           <h2>Profesionistë të vlerësuar</h2>
           <a href="#">Shiko te gjithë</a>
-          <img src="./assets/icons/arrow.svg" alt="Arrow Icon" />
+          <img src="./assets/icons/arrow.svg" alt="arrow icon" />
         </header>
         <div class="professional-cards">
           <div class="professional-card">
-            <img src="./assets/profesionisti.png" alt="Profesionisti Image" />
+            <img
+              src="./assets/images/electrician.jpeg"
+              alt="Arben Krasniqi - Elektricist"
+            />
             <div class="professional-information">
               <h3>Arben Krasniqi</h3>
               <p>Elektricist - Prishtinë</p>
               <h3>
-                <img src="./assets/icons/star.svg" alt="Star Icon" /> 4.9 (128
+                <img src="./assets/icons/star.svg" alt="star icon" /> 4.9 (128
                 vlerësime)
               </h3>
               <span>
-                <img src="./assets/icons/tick.svg" alt="Tick Icon" />I
+                <img src="./assets/icons/tick.svg" alt="tick icon" />I
                 verifikuar
               </span>
             </div>
@@ -267,16 +260,19 @@
             </div>
           </div>
           <div class="professional-card">
-            <img src="./assets/profesionisti.png" alt="Profesionisti Image" />
+            <img
+              src="./assets/images/cleaner.jpeg"
+              alt="Drita Berisha - Pastrim"
+            />
             <div class="professional-information">
               <h3>Drita Berisha</h3>
               <p>Pastrim - Prizren</p>
               <h3>
-                <img src="./assets/icons/star.svg" alt="Star Icon" /> 5.0 (86
+                <img src="./assets/icons/star.svg" alt="star icon" /> 5.0 (86
                 vlerësime)
               </h3>
               <span>
-                <img src="./assets/icons/tick.svg" alt="Tick Icon" />I
+                <img src="./assets/icons/tick.svg" alt="tick icon" />I
                 verifikuar
               </span>
             </div>
@@ -287,16 +283,19 @@
             </div>
           </div>
           <div class="professional-card">
-            <img src="./assets/profesionisti.png" alt="Profesionisti Image" />
+            <img
+              src="./assets/images/plumber.jpeg"
+              alt="Faton Gashi - Hidraulik"
+            />
             <div class="professional-information">
               <h3>Faton Gashi</h3>
               <p>Hidraulik - Pejë</p>
               <h3>
-                <img src="./assets/icons/star.svg" alt="Star Icon" /> 4.8 (203
+                <img src="./assets/icons/star.svg" alt="star icon" /> 4.8 (203
                 vlerësime)
               </h3>
               <span>
-                <img src="./assets/icons/tick.svg" alt="Tick Icon" />I
+                <img src="./assets/icons/tick.svg" alt="tick icon" />I
                 verifikuar
               </span>
             </div>
@@ -354,7 +353,7 @@
             <img
               class="testimonial-quote-icon"
               src="./assets/icons/quote.svg"
-              alt="Testimonial Icon"
+              alt="testimonial icon"
               width="28"
               height="24"
             />
@@ -411,10 +410,10 @@
           <div>
             <h3 class="footer-col-title">Shërbimet</h3>
             <ul class="footer-links">
-              <li><a href="#">Elektricist</a></li>
-              <li><a href="#">Hidraulik</a></li>
-              <li><a href="#">Pastrim</a></li>
-              <li><a href="#">Lyerje</a></li>
+              <li><a href="./mjeshtrit.html">Elektricist</a></li>
+              <li><a href="./mjeshtrit.html">Hidraulik</a></li>
+              <li><a href="./mjeshtrit.html">Pastrim</a></li>
+              <li><a href="./mjeshtrit.html">Lyerje</a></li>
             </ul>
           </div>
           <div>
@@ -430,13 +429,13 @@
           <p>&copy; 2026 Ndreqe</p>
           <div class="social-links">
             <a href="#" aria-label="Facebook">
-              <img src="./assets/icons/facebook.svg" alt="Facebook" />
+              <img src="./assets/icons/facebook.svg" alt="facebook" />
             </a>
             <a href="#" aria-label="Instagram">
-              <img src="./assets/icons/instagram.svg" alt="Instagram" />
+              <img src="./assets/icons/instagram.svg" alt="instagram" />
             </a>
             <a href="#" aria-label="LinkedIn">
-              <img src="./assets/icons/linkedin.svg" alt="LinkedIn" />
+              <img src="./assets/icons/linkedin.svg" alt="linkedIn" />
             </a>
           </div>
         </div>
