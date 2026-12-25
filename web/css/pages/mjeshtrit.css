@@ -22,17 +22,17 @@
 }
 
 .breadcrumb a:hover {
-  color: var(--primary);
+  color: var(--color-indigo);
 }
 
 .breadcrumb span:last-child {
-  color: var(--text);
+  color: var(--color-ink);
   font-weight: 500;
 }
 
 .page-intro h1 {
   margin: 0 0 10px;
-  color: var(--text);
+  color: var(--color-ink);
   font-family: var(--font-heading);
   font-size: 32px;
   font-weight: 800;
@@ -62,7 +62,7 @@
 }
 
 .search-form::before {
-  color: var(--primary);
+  color: var(--color-indigo);
   font-size: 18px;
   content: "⌕";
 }
@@ -75,7 +75,7 @@
   border: 0;
   outline: 0;
   background: transparent;
-  color: var(--text);
+  color: var(--color-ink);
   font-size: 13px;
 }
 
@@ -90,7 +90,7 @@
   padding: 0 14px;
   border: 0;
   border-radius: 20px;
-  background: var(--primary);
+  background: var(--color-indigo);
   color: var(--color-white);
   font-size: 12px;
   font-weight: 600;
@@ -123,7 +123,7 @@
 .filters {
   width: 100%;
   overflow: hidden;
-  border: 1px solid var(--border);
+  border: 1px solid var(--color-border);
   border-radius: 14px;
   background: var(--color-white);
 }
@@ -132,7 +132,7 @@
   margin: 0;
   padding: 18px 20px;
   border-bottom: 1px solid var(--color-line);
-  color: var(--text);
+  color: var(--color-ink);
   font-family: var(--font-heading);
   font-size: 15px;
   font-weight: 700;
@@ -167,7 +167,7 @@
 }
 
 #price-value {
-  color: var(--primary);
+  color: var(--color-indigo);
   font-weight: 700;
 }
 
@@ -192,7 +192,7 @@
   height: 14px;
   margin: 0;
   flex-shrink: 0;
-  accent-color: var(--primary);
+  accent-color: var(--color-indigo);
   cursor: pointer;
 }
 
@@ -211,7 +211,7 @@
 .filters input[type="range"] {
   width: 100%;
   margin: 8px 0 6px;
-  accent-color: var(--primary);
+  accent-color: var(--color-indigo);
   cursor: pointer;
 }
 
@@ -233,7 +233,7 @@
 .filters .clear-filters {
   display: block;
   margin-top: 14px;
-  color: var(--primary);
+  color: var(--color-indigo);
   text-align: center;
   font-size: 12px;
 }
@@ -302,8 +302,8 @@
   padding: 5px 12px;
   border: 1px solid var(--color-indigo-light);
   border-radius: 20px;
-  background: var(--primary-light);
-  color: var(--primary);
+  background: var(--color-indigo-light);
+  color: var(--color-indigo);
   font-size: 12px;
   white-space: nowrap;
 }
@@ -312,18 +312,18 @@
   padding: 0;
   border: 0;
   background: transparent;
-  color: var(--primary);
+  color: var(--color-indigo);
   font-size: 15px;
   line-height: 1;
   cursor: pointer;
 }
 
 .filter-tag button:hover {
-  color: var(--text);
+  color: var(--color-ink);
 }
 
 .active-filters .clear-filters {
-  color: var(--primary);
+  color: var(--color-indigo);
   font-size: 12px;
   white-space: nowrap;
 }
@@ -346,7 +346,7 @@
   display: flex;
   flex-direction: column;
   gap: 12px;
-  border: 1px solid var(--border);
+  border: 1px solid var(--color-border);
   border-radius: 14px;
   background: var(--color-white);
   transition:
@@ -377,7 +377,7 @@
   justify-content: center;
   border-radius: 50%;
   background: var(--color-indigo-light);
-  color: var(--primary);
+  color: var(--color-indigo);
   font-size: 14px;
   font-weight: 500;
 }
@@ -408,8 +408,8 @@
   padding: 2px 8px;
   border: 1px solid var(--color-indigo-light);
   border-radius: 20px;
-  background: var(--primary-light);
-  color: var(--primary);
+  background: var(--color-indigo-light);
+  color: var(--color-indigo);
   font-size: 10px;
   font-weight: 600;
   white-space: nowrap;
@@ -478,16 +478,16 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  border: 1px solid var(--primary);
+  border: 1px solid var(--color-indigo);
   border-radius: 20px;
-  color: var(--primary);
+  color: var(--color-indigo);
   font-size: 11px;
   font-weight: 500;
   white-space: nowrap;
 }
 
 .professional-footer > a:not(.btn-primary):hover {
-  background: var(--primary-light);
+  background: var(--color-indigo-light);
 }
 
 .professional-footer .btn-primary {
@@ -505,17 +505,17 @@
   margin: 28px auto 0;
   padding: 0 18px;
   display: block;
-  border: 1px solid var(--primary);
+  border: 1px solid var(--color-indigo);
   border-radius: 20px;
   background: var(--color-white);
-  color: var(--primary);
+  color: var(--color-indigo);
   font-size: 12px;
   font-weight: 500;
   cursor: pointer;
 }
 
 .load-more:hover {
-  background: var(--primary-light);
+  background: var(--color-indigo-light);
 }
 
 .load-more[hidden] {
@@ -541,12 +541,12 @@
 
 .empty-state p {
   margin: 0 0 12px;
-  color: var(--text-secondary);
+  color: var(--color-slate);
   font-size: 13px;
 }
 
 .empty-state a {
-  color: var(--primary);
+  color: var(--color-indigo);
   font-size: 13px;
 }
 
@@ -554,7 +554,7 @@
 
 .filters select:hover,
 .sort-options select:hover {
-  border-color: var(--primary);
+  border-color: var(--color-indigo);
 }
 
 .filters select:focus,
@@ -562,11 +562,11 @@
 .search-form:focus-within {
   outline: 2px solid rgba(81, 69, 232, 0.15);
   outline-offset: 1px;
-  border-color: var(--primary);
+  border-color: var(--color-indigo);
 }
 
 .filters input:focus-visible {
-  outline: 2px solid var(--primary);
+  outline: 2px solid var(--color-indigo);
   outline-offset: 2px;
 }
 
