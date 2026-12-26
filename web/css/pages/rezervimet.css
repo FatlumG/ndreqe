@@ -1,4 +1,4 @@
-@import url("../base.css");
+﻿@import url("../base.css");
 @import url("../layout.css");
 @import url("../variables.css");
 
@@ -228,23 +228,68 @@
   font-weight: 700;
 }
 
-/* ---------- Mobile ---------- */
+/* ---------- Responsive: Tablet dhe Mobile ---------- */
 @media (max-width: 768px) {
+  .reservations-container {
+    padding: 0 16px;
+  }
+
+  .page-hero {
+    padding: 28px 0;
+    margin-bottom: 24px;
+  }
+
+  .page-hero h2 {
+    font-size: var(--text-2xl);
+  }
+
   .stats-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+    margin-bottom: 24px;
+  }
+
+  .stat-card {
+    min-width: 0;
+    padding: 12px 8px;
+  }
+
+  .stat-label {
+    font-size: 11px;
+  }
+
+  .stat-number {
+    font-size: 22px;
+  }
+
+  .reservation-tabs {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    width: 100%;
+    gap: 6px;
+  }
+
+  .tab-button {
+    padding: 10px 6px;
+    text-align: center;
+  }
+
+  .filters-row {
+    align-items: stretch;
   }
 
   .search-wrapper {
     width: 100%;
+    min-width: 0;
   }
 
-  /* Tabela bëhet karta */
+  .reservation-search {
+    box-sizing: border-box;
+  }
+
   .table-wrapper {
     border: none;
-  }
-
-  .reservations-table thead {
-    display: none;
+    overflow: visible;
   }
 
   .reservations-table,
@@ -252,17 +297,87 @@
   .reservations-table tr,
   .reservations-table td {
     display: block;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .reservations-table thead {
+    display: none;
   }
 
   .reservations-table tr {
-    margin-bottom: var(--space-3);
-    padding: var(--space-2);
+    margin-bottom: 16px;
+    padding: 10px;
     border: 1px solid var(--color-line);
-    border-radius: var(--radius);
+    border-radius: var(--radius-lg);
+    background: var(--color-white);
   }
 
   .reservations-table td {
-    padding: 6px 8px;
+    padding: 9px 4px;
+    border-bottom: 1px solid var(--color-line);
+    overflow-wrap: anywhere;
+  }
+
+  .reservations-table tr td:last-child {
     border-bottom: none;
+  }
+
+  .master-avatar {
+    vertical-align: middle;
+  }
+
+  .action-button {
+    margin: 4px 4px 4px 0;
+  }
+
+  .table-total {
+    text-align: left;
+  }
+}
+
+@media (max-width: 480px) {
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .stat-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 14px;
+  }
+
+  .stat-label,
+  .stat-number {
+    margin: 0;
+  }
+
+  .page-hero h2 {
+    font-size: 24px;
+  }
+
+  .breadcrumb {
+    overflow-wrap: anywhere;
+  }
+}
+
+/* Etiketat e kolonave ne pamjen mobile */
+@media (max-width: 768px) {
+  .reservations-table td:nth-child(1)::before { content: "Nr."; }
+  .reservations-table td:nth-child(2)::before { content: "Mjeshtri"; }
+  .reservations-table td:nth-child(3)::before { content: "Sherbimi"; }
+  .reservations-table td:nth-child(4)::before { content: "Data"; }
+  .reservations-table td:nth-child(5)::before { content: "Ora"; }
+  .reservations-table td:nth-child(6)::before { content: "Cmimi"; }
+  .reservations-table td:nth-child(7)::before { content: "Statusi"; }
+  .reservations-table td:nth-child(8)::before { content: "Veprimet"; }
+
+  .reservations-table td::before {
+    display: inline-block;
+    min-width: 86px;
+    margin-right: 8px;
+    color: var(--color-muted);
+    font-weight: 700;
   }
 }
