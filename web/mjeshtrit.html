@@ -64,92 +64,100 @@
       <section class="professionals-section">
         <div class="professionals-container">
           <aside class="filters">
-            <h2>Filtrat</h2>
-            <form action="mjeshtrit.html" method="get">
-              <fieldset>
-                <legend>Shërbimi</legend>
-                <label>
-                  <input type="checkbox" name="category" value="hidraulik" />
-                  Hidraulik
-                </label>
-                <label>
-                  <input type="checkbox" name="category" value="elektricist" />
-                  Elektricist
-                </label>
-                <label>
-                  <input type="checkbox" name="category" value="montues" />
-                  Montues
-                </label>
-                <label>
-                  <input type="checkbox" name="category" value="pastrim" />
-                  Pastrim
-                </label>
-                <label>
-                  <input type="checkbox" name="category" value="lyerje" />
-                  Lyerje
-                </label>
-                <label>
-                  <input type="checkbox" name="category" value="mekanik" />
-                  Mekanik
-                </label>
-              </fieldset>
-              <fieldset>
-                <legend>Qyteti</legend>
-                <select name="city">
-                  <option value="">Të gjitha qytetet</option>
-                  <option value="prishtine">Prishtinë</option>
-                  <option value="prizren">Prizren</option>
-                  <option value="gjilan">Gjilan</option>
-                  <option value="peje">Pejë</option>
-                  <option value="ferizaj">Ferizaj</option>
-                  <option value="gjakove">Gjakovë</option>
-                  <option value="mitrovice">Mitrovicë</option>
-                </select>
-              </fieldset>
-              <fieldset>
-                <legend>Vlerësimi</legend>
-                <label>
-                  <input type="radio" name="rating" value="4.5" />
-                  4.5 e lartë
-                </label>
-                <label>
-                  <input type="radio" name="rating" value="4" checked />
-                  4.0 e lartë
-                </label>
-                <label>
-                  <input type="radio" name="rating" value="0" />
-                  Të gjitha
-                </label>
-              </fieldset>
-              <fieldset>
-                <legend>
-                  Çmimi deri në
-                  <output id="price-value" for="price">100€</output>
-                </legend>
-                <input
-                  type="range"
-                  id="price"
-                  name="price"
-                  min="10"
-                  max="100"
-                  value="100"
-                />
-                <div class="price-range">
-                  <span>10€</span>
-                  <span>100€</span>
-                </div>
-              </fieldset>
-              <fieldset>
-                <label>
-                  <input type="checkbox" name="verified" value="true" />
-                  Vetëm të verifikuar
-                </label>
-              </fieldset>
-              <button type="submit" class="btn-primary">Apliko filtrat</button>
-              <a href="mjeshtrit.html" class="clear-filters">
-                Pastro filtrat
-              </a>
-            </form>
+            <details class="filters-panel" open>
+              <summary>Filtrat</summary>
+              <form action="mjeshtrit.html" method="get">
+                <fieldset>
+                  <legend>Shërbimi</legend>
+                  <label>
+                    <input type="checkbox" name="category" value="hidraulik" />
+                    Hidraulik
+                  </label>
+                  <label>
+                    <input
+                      type="checkbox"
+                      name="category"
+                      value="elektricist"
+                    />
+                    Elektricist
+                  </label>
+                  <label>
+                    <input type="checkbox" name="category" value="montues" />
+                    Montues
+                  </label>
+                  <label>
+                    <input type="checkbox" name="category" value="pastrim" />
+                    Pastrim
+                  </label>
+                  <label>
+                    <input type="checkbox" name="category" value="lyerje" />
+                    Lyerje
+                  </label>
+                  <label>
+                    <input type="checkbox" name="category" value="mekanik" />
+                    Mekanik
+                  </label>
+                </fieldset>
+                <fieldset>
+                  <legend>Qyteti</legend>
+                  <select name="city">
+                    <option value="">Të gjitha qytetet</option>
+                    <option value="prishtine">Prishtinë</option>
+                    <option value="prizren">Prizren</option>
+                    <option value="gjilan">Gjilan</option>
+                    <option value="peje">Pejë</option>
+                    <option value="ferizaj">Ferizaj</option>
+                    <option value="gjakove">Gjakovë</option>
+                    <option value="mitrovice">Mitrovicë</option>
+                  </select>
+                </fieldset>
+                <fieldset>
+                  <legend>Vlerësimi</legend>
+                  <label>
+                    <input type="radio" name="rating" value="4.5" />
+                    4.5 e lartë
+                  </label>
+                  <label>
+                    <input type="radio" name="rating" value="4" checked />
+                    4.0 e lartë
+                  </label>
+                  <label>
+                    <input type="radio" name="rating" value="0" />
+                    Të gjitha
+                  </label>
+                </fieldset>
+                <fieldset>
+                  <legend>
+                    Çmimi deri në
+                    <output id="price-value" for="price">100€</output>
+                  </legend>
+                  <input
+                    type="range"
+                    id="price"
+                    name="price"
+                    min="10"
+                    max="100"
+                    value="100"
+                  />
+                  <div class="price-range">
+                    <span>10€</span>
+                    <span>100€</span>
+                  </div>
+                </fieldset>
+                <fieldset>
+                  <label>
+                    <input type="checkbox" name="verified" value="true" />
+                    Vetëm të verifikuar
+                  </label>
+                </fieldset>
+                <button type="submit" class="btn-primary">
+                  Apliko filtrat
+                </button>
+                <a href="mjeshtrit.html" class="clear-filters">
+                  Pastro filtrat
+                </a>
+              </form>
+            </details>
           </aside>
           <div class="professionals-results">
             <div class="results-toolbar">
