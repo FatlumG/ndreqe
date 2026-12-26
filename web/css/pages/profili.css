@@ -6,6 +6,7 @@
   background-color: var(--color-mist);
   color: var(--color-ink);
   padding: 24px 0 0;
+  overflow-x: clip;
 }
 .profili-page .container {
   max-width: var(--container-width, 1140px);
@@ -34,6 +35,8 @@
   display: flex;
   flex-direction: column;
   gap: 20px;
+  order: 1;
+  min-width: 0;
 }
 .profili-krye {
   background: var(--color-white);
@@ -41,7 +44,7 @@
   border-radius: 16px;
   padding: 24px;
   display: grid;
-  grid-template-columns: auto 1fr;
+  grid-template-columns: auto minmax(0, 1fr);
   gap: 16px 20px;
   align-items: center;
 }
@@ -136,6 +139,10 @@
 }
 .link-btn:hover {
   text-decoration: underline;
+}
+.tabela-wrapper {
+  width: 100%;
+  overflow-x: auto;
 }
 .tabela-cmime {
   width: 100%;
@@ -243,6 +250,7 @@
   background: var(--color-mist);
   border-radius: 12px;
   padding: 18px;
+  min-width: 0;
 }
 .nota-madhe {
   font-family: var(--font-heading);
@@ -291,6 +299,7 @@
   display: flex;
   flex-direction: column;
   gap: 16px;
+  min-width: 0;
 }
 .koment {
   padding-bottom: 16px;
@@ -348,8 +357,9 @@
   color: var(--color-ink);
 }
 .kartela-rezervimit {
-  position: sticky;
-  top: 24px;
+  position: static;
+  top: auto;
+  order: 2;
   background: var(--color-white);
   border: 1px solid var(--color-line);
   border-radius: 16px;
@@ -357,6 +367,7 @@
   display: flex;
   flex-direction: column;
   gap: 12px;
+  min-width: 0;
 }
 .cmimi-nga {
   margin: 0;
@@ -399,7 +410,6 @@
   background: var(--color-indigo-dark);
   border-color: var(--color-indigo-dark);
 }
-/* MJESHTËR TË NGJASHËM */
 .mjeshter-ngjashem {
   margin-top: 32px;
   padding: 32px 24px 48px;
@@ -430,6 +440,7 @@
   flex-direction: column;
   justify-content: space-between;
   gap: 14px;
+  min-width: 0;
 }
 
 .kartela-krye {
@@ -550,14 +561,29 @@
   border-color: var(--color-indigo-dark);
 }
 
-/* Responsive për këtë seksion */
 @media (max-width: 960px) {
   .kartelat-ngjashme {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .profili-grid {
     grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .vleresimet-box {
+    grid-template-columns: 1fr;
+    gap: 20px;
   }
 }
 
 @media (max-width: 680px) {
+  .kartelat-ngjashme {
+    grid-template-columns: 1fr;
+  }
+
   .mjeshter-ngjashem {
     padding: 24px 16px 36px;
   }
@@ -572,27 +598,26 @@
   }
 }
 
-/* Fsheh rrethin standard të radio button-it */
+@media (max-width: 480px) {
+  .profili-page .container {
+    padding: 0 16px;
+  }
+}
+
 .dita input,
 .orari input {
   display: none;
 }
-
-/* Kur selektohet një ditë (ngjyrë vjollcë me tekst të bardhë) */
 .dita:has(input:checked) {
   background: var(--color-indigo);
   color: var(--color-white);
   border-color: var(--color-indigo);
 }
-
-/* Kur selektohet një orë (ngjyrë vjollcë e hapur) */
 .orari:has(input:checked) {
   background: var(--color-indigo-light);
   color: var(--color-indigo);
   border-color: var(--color-indigo);
 }
-
-/* Kur ora është e zënë (disabled) */
 .orari:has(input:disabled) {
   opacity: 0.45;
   cursor: not-allowed;
