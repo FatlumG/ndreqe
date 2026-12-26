@@ -22,7 +22,7 @@ export default function ProfessionalCard({ professional }) {
 
             {professional.verified && (
               <span className="inline-flex items-center gap-1 rounded-full bg-brand-light px-1.5 py-0.5 text-[9px] font-medium text-brand">
-                <img src={tickIcon} alt="" className="h-3 w-3" /> I verifikuar
+                <img src={tickIcon} alt="" className="h-2 w-2" /> I verifikuar
               </span>
             )}
           </div>
