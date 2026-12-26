@@ -6,7 +6,6 @@
   background-color: var(--color-mist);
   color: var(--color-ink);
   padding: 24px 0 0;
-  overflow-x: clip;
 }
 .profili-page .container {
   max-width: var(--container-width, 1140px);
@@ -357,8 +356,8 @@
   color: var(--color-ink);
 }
 .kartela-rezervimit {
-  position: static;
-  top: auto;
+  position: sticky;
+  top: 24px;
   order: 2;
   background: var(--color-white);
   border: 1px solid var(--color-line);
@@ -576,6 +575,10 @@
   .vleresimet-box {
     grid-template-columns: 1fr;
     gap: 20px;
+  }
+
+  .kartela-rezervimit {
+    position: static;
   }
 }
 
