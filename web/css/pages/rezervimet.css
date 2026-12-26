@@ -334,6 +334,23 @@
   .table-total {
     text-align: left;
   }
+
+    .reservations-table td:nth-child(1)::before { content: "Nr."; }
+  .reservations-table td:nth-child(2)::before { content: "Mjeshtri"; }
+  .reservations-table td:nth-child(3)::before { content: "Shërbimi"; }
+  .reservations-table td:nth-child(4)::before { content: "Data"; }
+  .reservations-table td:nth-child(5)::before { content: "Ora"; }
+  .reservations-table td:nth-child(6)::before { content: "Çmimi"; }
+  .reservations-table td:nth-child(7)::before { content: "Statusi"; }
+  .reservations-table td:nth-child(8)::before { content: "Veprimet"; }
+
+  .reservations-table td::before {
+    display: inline-block;
+    min-width: 86px;
+    margin-right: 8px;
+    color: var(--color-muted);
+    font-weight: 700;
+  }
 }
 
 @media (max-width: 480px) {
@@ -359,25 +376,5 @@
 
   .breadcrumb {
     overflow-wrap: anywhere;
-  }
-}
-
-/* Etiketat e kolonave ne pamjen mobile */
-@media (max-width: 768px) {
-  .reservations-table td:nth-child(1)::before { content: "Nr."; }
-  .reservations-table td:nth-child(2)::before { content: "Mjeshtri"; }
-  .reservations-table td:nth-child(3)::before { content: "Sherbimi"; }
-  .reservations-table td:nth-child(4)::before { content: "Data"; }
-  .reservations-table td:nth-child(5)::before { content: "Ora"; }
-  .reservations-table td:nth-child(6)::before { content: "Cmimi"; }
-  .reservations-table td:nth-child(7)::before { content: "Statusi"; }
-  .reservations-table td:nth-child(8)::before { content: "Veprimet"; }
-
-  .reservations-table td::before {
-    display: inline-block;
-    min-width: 86px;
-    margin-right: 8px;
-    color: var(--color-muted);
-    font-weight: 700;
   }
 }
