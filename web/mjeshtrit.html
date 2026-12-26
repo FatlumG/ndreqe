@@ -3,10 +3,8 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-
     <link
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap"
       rel="stylesheet"
@@ -14,31 +12,38 @@
     <link rel="stylesheet" href="./css/variables.css" />
     <link rel="stylesheet" href="./css/base.css" />
     <link rel="stylesheet" href="./css/pages/mjeshtrit.css" />
-
     <meta
       name="description"
       content="Gjej mjeshtra të verifikuar në Kosovë me çmime të qarta dhe vlerësime të vërteta."
     />
-
     <title>Mjeshtrit | Ndreqe</title>
   </head>
   <body>
     <header class="site-header">
       <div class="header-container">
-        <a href="./index.html" class="logo">
-          <img src="./assets/logos/logo.svg" alt="Ndreqe Logo" />
-        </a>
+        <div class="logo">
+          <a href="./index.html" aria-label="Ndreqe - Ballina">
+            <img src="./assets/logos/logo.svg" alt="Ndreqe Logo" />
+          </a>
+          <h1>Ndreqe</h1>
+        </div>
         <nav class="main-nav">
           <ul>
+            <li><a href="./index.html#sherbimet">Shërbimet</a></li>
             <li><a href="./mjeshtrit.html">Mjeshtrit</a></li>
             <li><a href="./index.html#si-funksionon">Si funksionon</a></li>
             <li><a href="./rezervimet.html">Rezervimet e mia</a></li>
+            <li>
+              <a href="./index.html#profesionistet">Për profesionistët</a>
+            </li>
           </ul>
         </nav>
-
         <div class="header-actions">
           <a href="./rezervo.html" class="btn-primary">Rezervo</a>
         </div>
+        <button type="button" class="menu-button" aria-label="Hap menunë">
+          ☰
+        </button>
       </div>
     </header>
     <main>
@@ -273,5 +278,6 @@
     </footer>
     <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
     <script src="./js/pages/mjeshtrit.js"></script>
+    <script src="./js/menu.js"></script>
   </body>
 </html>

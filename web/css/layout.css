@@ -217,6 +217,74 @@
   object-fit: contain;
 }
 
+/* Hamburger menu */
+.menu-button {
+  display: none;
+  padding: 4px 10px;
+  border: none;
+  background: none;
+  color: var(--color-ink);
+  font-size: 26px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+@media (max-width: 900px) {
+  .site-header .header-container {
+    position: relative;
+    z-index: 20;
+  }
+
+  .site-header .header-actions {
+    margin-left: auto;
+  }
+
+  .menu-button {
+    display: block;
+  }
+
+  .site-header .main-nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    margin: 8px 0 0;
+    padding: 8px 16px;
+    background: var(--color-white);
+    border: 1px solid var(--color-line);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+  }
+
+  .site-header .main-nav.open {
+    display: block;
+  }
+
+  .site-header .main-nav ul {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+  }
+
+  .site-header .main-nav a {
+    display: block;
+    padding: 12px 0;
+  }
+}
+
+/* Footer on phone */
+@media (max-width: 560px) {
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 32px 16px;
+  }
+
+  .footer-brand {
+    grid-column: 1 / -1;
+  }
+}
+
 @media (max-width: 900px) {
   .site-header {
     padding: 0 var(--space-3);
@@ -266,111 +334,37 @@
     margin-top: var(--space-5);
   }
 }
-/* HEADER NAVIGATION - MJESHTRIT */
-.site-header .nav-links {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: var(--space-5);
-  margin: 0;
-  padding: 0;
-}
 
-.site-header .nav-links a {
-  display: inline-block;
-  color: var(--color-ink);
-  font-size: var(--text-sm);
-  font-weight: 500;
-  text-decoration: none;
-  white-space: nowrap;
-  transition: color 0.2s ease;
-}
-
-.site-header .nav-links a:hover,
-.site-header .nav-links a.active {
-  color: var(--color-indigo);
-}
-
-/* HEADER ACTIONS */
-.site-header .nav-actions {
-  display: flex;
-  align-items: center;
-  gap: 20px;
-  flex-shrink: 0;
-}
-
-.site-header .nav-actions a:not(.btn-primary) {
-  color: var(--color-ink);
-  font-size: 14px;
-  font-weight: 600;
-  text-decoration: none;
-  white-space: nowrap;
-}
-
-/* FOOTER - MJESHTRIT */
-.site-footer .footer-container {
-  display: grid;
-  grid-template-columns: 1.4fr repeat(3, 1fr);
-  gap: 32px;
-  max-width: 1200px;
-  margin: 0 auto;
-}
-
-.site-footer .footer-brand p {
-  max-width: 240px;
-  color: var(--color-muted);
-  font-size: 14px;
-  line-height: 1.6;
-}
-
-.site-footer .footer-column h2 {
-  margin: 0 0 16px;
-  color: var(--color-ink);
-  font-size: 14px;
-  font-weight: 700;
-}
-
-.site-footer .footer-column ul {
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-.site-footer .footer-column a {
-  color: var(--color-slate);
-  font-size: 14px;
-  text-decoration: none;
-}
-
-.site-footer .footer-column a:hover {
-  color: var(--color-indigo);
-}
-
-.site-footer .footer-bottom {
-  max-width: 1200px;
-  margin: 32px auto 0;
-  padding-top: 20px;
-  border-top: 1px solid var(--color-line);
-}
-
+/* Header and footer on phone */
 @media (max-width: 700px) {
-  .site-header .nav-actions {
+  .site-header {
     flex-wrap: wrap;
-    justify-content: center;
+    gap: 12px;
+    padding: 12px 16px;
   }
 
-  .site-footer .footer-container {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 28px 20px;
+  .site-header .header-container {
+    flex-wrap: wrap;
+    gap: 12px;
   }
-}
 
-@media (max-width: 450px) {
-  .site-footer .footer-container {
-    grid-template-columns: 1fr;
+  .site-header .main-nav {
+    order: 3;
+    width: 100%;
+    margin: 0;
+  }
+
+  .site-header .main-nav ul {
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 32px 16px;
+  }
+
+  .footer-brand {
+    grid-column: 1 / -1;
   }
 }
