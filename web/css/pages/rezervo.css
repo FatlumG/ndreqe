@@ -340,18 +340,12 @@ main hr {
 }
 
 @media (max-width: 767px) {
-  html,
-  body {
-    max-width: 100%;
-    overflow-x: clip;
-  }
-
   main,
   .booking-container {
     width: 100%;
     max-width: 100%;
     margin-inline: auto;
-    padding-inline: 12px;
+    padding-inline: 16px;
     box-sizing: border-box;
   }
 
@@ -359,134 +353,82 @@ main hr {
     width: 100%;
     max-width: 100%;
     margin: 0 auto;
-    padding: 18px;
+    padding: 16px;
     box-sizing: border-box;
-  }
-
-  header,
-  header .container,
-  header nav {
-    width: 100%;
-    max-width: 100%;
-    min-width: 0;
-    gap: 8px;
-    padding-inline: 10px;
-    overflow: hidden;
-    box-sizing: border-box;
-  }
-
-  header nav a:not(:last-child):not(.btn):not(.cta) {
-    display: none;
-  }
-
-  header a,
-  header button {
-    font-size: 13px;
-    white-space: nowrap;
-    flex-shrink: 0;
   }
 
   main header nav[aria-label="Breadcrumb"],
   main header nav[aria-label="Breadcrumb"] a,
   main header nav[aria-label="Breadcrumb"] span {
-    display: inline !important;
-    visibility: visible !important;
-    opacity: 1 !important;
-    font-size: 13px !important;
-    color: #111827 !important;
+    display: inline;
+    visibility: visible;
+    opacity: 1;
+    font-size: 13px;
+    color: var(--color-ink);
   }
 
-  @media (max-width: 767px) {
-    .steps {
-      display: flex;
-      gap: 6px;
-      padding: 0;
-      list-style: none;
-      overflow-x: auto;
-      white-space: nowrap;
-    }
-
-    .steps li {
-      display: inline-flex;
-      align-items: center;
-      gap: 4px;
-      font-size: 11px;
-      flex-shrink: 0;
-    }
+  main > header,
+  main > header nav,
+  main > header h1,
+  .steps,
+  .booking-container,
+  .booking-form,
+  .booking-form h2,
+  .form-group,
+  .form-group label {
+    padding-left: 0;
+    padding-right: 0;
+    margin-left: 0;
+    margin-right: 0;
+    text-align: left;
+    align-self: stretch;
   }
 
-  @media (max-width: 767px) {
-    main {
-      padding-inline: 16px;
-      box-sizing: border-box;
-    }
-
-    main > header,
-    main > header nav,
-    main > header h1,
-    .steps,
-    .booking-container,
-    .booking-form,
-    .booking-form h2,
-    .form-group,
-    .form-group label {
-      padding-left: 0;
-      padding-right: 0;
-      margin-left: 0;
-      margin-right: 0;
-      text-align: left;
-      align-self: stretch;
-    }
-
-    .booking-form {
-      padding: 16px;
-    }
+  .steps {
+    display: flex;
+    gap: 6px;
+    padding: 0;
+    list-style: none;
+    overflow-x: auto;
+    white-space: nowrap;
   }
 
-  @media (max-width: 767px) {
-    .form-actions {
-      width: 100%;
-    }
-
-    .form-actions .btn-primary,
-    #next-step {
-      width: 100%;
-      box-sizing: border-box;
-    }
+  .steps li {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 11px;
+    flex-shrink: 0;
   }
 
-  @media (max-width: 767px) {
-    .footer-bottom {
-      display: flex !important;
-      flex-direction: row !important;
-      align-items: center !important;
-      justify-content: space-between !important;
-      gap: 12px;
-    }
-
-    .footer-bottom .social-links {
-      order: -1 !important;
-      display: flex !important;
-      align-items: center;
-      gap: 8px;
-    }
-
-    .footer-bottom p {
-      order: 1 !important;
-      margin: 0 !important;
-      white-space: nowrap;
-    }
+  .form-actions {
+    width: 100%;
   }
 
-  @media (max-width: 767px) {
-    .form-group select {
-      appearance: none;
-      -webkit-appearance: none;
-      padding-right: 28px;
-      background-color: #ffffff;
-      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%23111' stroke-width='2'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
-      background-repeat: no-repeat;
-      background-position: right 12px center;
-    }
+  .form-actions .btn-primary,
+  #next-step {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .form-group select {
+    appearance: none;
+    -webkit-appearance: none;
+    padding-right: 28px;
+    background-color: var(--color-white);
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%23111' stroke-width='2'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 12px center;
+  }
+
+  .booking-form {
+    padding: 20px 16px;
+  }
+
+  .booking-form h2,
+  .form-group,
+  .form-group label {
+    padding-left: 4px;
+    padding-right: 4px;
   }
 }
