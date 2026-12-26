@@ -123,7 +123,7 @@
 .filters {
   width: 100%;
   overflow: hidden;
-  border: 1px solid var(--color-border);
+  border: 1px solid var(--color-line);
   border-radius: 14px;
   background: var(--color-white);
 }
@@ -228,6 +228,7 @@
   height: 38px;
   margin-top: 16px;
   font-size: 12px;
+  border-radius: 20px;
 }
 
 .filters .clear-filters {
@@ -346,7 +347,7 @@
   display: flex;
   flex-direction: column;
   gap: 12px;
-  border: 1px solid var(--color-border);
+  border: 1px solid var(--color-line);
   border-radius: 14px;
   background: var(--color-white);
   transition:
@@ -472,29 +473,46 @@
   font-weight: 700;
 }
 
-.professional-footer > a:not(.btn-primary) {
+/* Te dy butonat */
+.professional-footer .btn-profile,
+.professional-footer .btn-primary {
+  flex: 1 1 0;
+  min-width: 0;
   height: 34px;
-  padding: 0 14px;
+  padding: 0 10px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  border: 1px solid var(--color-indigo);
+  box-sizing: border-box;
   border-radius: 20px;
-  color: var(--color-indigo);
+  font-family: var(--font-body);
   font-size: 11px;
   font-weight: 500;
+  line-height: 1;
   white-space: nowrap;
+  text-decoration: none;
 }
 
-.professional-footer > a:not(.btn-primary):hover {
+/* Shiko profilin */
+.professional-footer .btn-profile {
+  border: 1px solid var(--color-indigo);
+  background: var(--color-white);
+  color: var(--color-indigo);
+}
+
+.professional-footer .btn-profile:hover {
   background: var(--color-indigo-light);
 }
 
+/* Rezervo */
 .professional-footer .btn-primary {
-  min-width: 76px;
-  height: 34px;
-  padding: 0 14px;
-  font-size: 11px;
+  border: 1px solid var(--color-indigo);
+  background: var(--color-indigo);
+  color: var(--color-white);
+}
+
+.professional-footer .btn-primary:hover {
+  background: var(--color-indigo-dark);
 }
 
 /* ================= SHFAQ MË SHUMË ================= */
