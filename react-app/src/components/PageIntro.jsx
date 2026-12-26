@@ -44,9 +44,7 @@ export default function PageIntro({
           {title}
         </h1>
 
-        <p style={{ margin: 0, fontSize: 15, color: "#475569" }}>
-          {subtitle}
-        </p>
+        <p style={{ margin: 0, fontSize: 15, color: "#475569" }}>{subtitle}</p>
 
         <form
           onSubmit={handleSubmit}
@@ -65,7 +63,12 @@ export default function PageIntro({
             src={searchIcon}
             alt=""
             aria-hidden="true"
-            style={{ width: 18, height: 18, flexShrink: 0, objectFit: "contain" }}
+            style={{
+              width: 18,
+              height: 18,
+              flexShrink: 0,
+              objectFit: "contain",
+            }}
           />
 
           <input

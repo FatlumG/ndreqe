@@ -3,7 +3,6 @@ import facebookIcon from "../assets/icons/facebook.svg";
 import instagramIcon from "../assets/icons/instagram.svg";
 import linkedinIcon from "../assets/icons/linkedin.svg";
 
-const P = "var(--color-indigo, #4f46e5)";
 const INK = "var(--color-ink, #1e1b4b)";
 const MUTED = "#64748b";
 
@@ -32,9 +31,23 @@ const btn = {
 
 export default function Footer() {
   return (
-    <footer style={{ background: "#fff", borderTop: "1px solid #eef2ff", padding: "48px 16px 28px" }}>
-      <div style={{ maxWidth: "var(--container-width, 1200px)", margin: "0 auto" }}>
-        <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(175px, 1fr))", gap: 32 }}>
+    <footer
+      style={{
+        background: "#fff",
+        borderTop: "1px solid #eef2ff",
+        padding: "48px 16px 28px",
+      }}
+    >
+      <div
+        style={{ maxWidth: "var(--container-width, 1200px)", margin: "0 auto" }}
+      >
+        <div
+          style={{
+            display: "grid",
+            gridTemplateColumns: "repeat(auto-fit, minmax(175px, 1fr))",
+            gap: 32,
+          }}
+        >
           <div>
             <a
               href="/"
@@ -50,19 +63,41 @@ export default function Footer() {
                 style={{ height: 32, width: "auto", objectFit: "contain" }}
               />
             </a>
-            <p style={{ margin: "12px 0 0", fontSize: 13, color: MUTED, maxWidth: 230 }}>
+            <p
+              style={{
+                margin: "12px 0 0",
+                fontSize: 13,
+                color: MUTED,
+                maxWidth: 230,
+              }}
+            >
               Profesionistë të besuar për shtëpinë tënde, në gjithë Kosovën.
             </p>
           </div>
 
           {cols.map(([title, links]) => (
             <div key={title}>
-              <div style={{ fontSize: 13, fontWeight: 700, color: INK, marginBottom: 12 }}>{title}</div>
+              <div
+                style={{
+                  fontSize: 13,
+                  fontWeight: 700,
+                  color: INK,
+                  marginBottom: 12,
+                }}
+              >
+                {title}
+              </div>
               {links.map((l) => (
                 <a
                   key={l}
                   href={`#${l.toLowerCase().replace(/\s+/g, "-")}`}
-                  style={{ display: "block", fontSize: 13, color: MUTED, textDecoration: "none", marginBottom: 8 }}
+                  style={{
+                    display: "block",
+                    fontSize: 13,
+                    color: MUTED,
+                    textDecoration: "none",
+                    marginBottom: 8,
+                  }}
                 >
                   {l}
                 </a>
@@ -88,11 +123,22 @@ export default function Footer() {
           <span>© 2026 Ndreqe</span>
           <div style={{ display: "flex", gap: 10 }}>
             {socials.map(([name, src]) => (
-              <a key={name} href={`#${name.toLowerCase()}`} aria-label={name} style={btn}>
+              <a
+                key={name}
+                href={`#${name.toLowerCase()}`}
+                aria-label={name}
+                style={btn}
+              >
                 <img
                   src={src}
                   alt={name}
-                  style={{ width: "100%", height: "100%", objectFit: "contain", display: "block", mixBlendMode: "multiply" }}
+                  style={{
+                    width: "100%",
+                    height: "100%",
+                    objectFit: "contain",
+                    display: "block",
+                    mixBlendMode: "multiply",
+                  }}
                 />
               </a>
             ))}

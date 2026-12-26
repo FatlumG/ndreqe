@@ -1,25 +1,24 @@
-import React, { useState } from 'react';
-import logo from '../assets/logos/a.svg';
+import { useState } from "react";
+import logo from "../assets/logos/a.svg";
 
 const Header = () => {
-  const [activeLink, setActiveLink] = useState('Mjeshtrit');
+  const [activeLink, setActiveLink] = useState("Mjeshtrit");
 
   const navLinks = [
-    { name: 'Mjeshtrit', href: '#mjeshtrit' },
-    { name: 'Si funksionon', href: '#si-funksionon' },
-    { name: 'Rezervimet e mia', href: '#rezervimet' },
+    { name: "Mjeshtrit", href: "#mjeshtrit" },
+    { name: "Si funksionon", href: "#si-funksionon" },
+    { name: "Rezervimet e mia", href: "#rezervimet" },
   ];
 
   return (
     <header className="w-full bg-[#eef2ff]">
       <div className="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
-        
         {/* Logo */}
         <a href="/" className="flex items-center">
-          <img 
-            src={logo} 
-            alt="Ndreqe Logo" 
-            className="h-8 w-auto object-contain" 
+          <img
+            src={logo}
+            alt="Ndreqe Logo"
+            className="h-8 w-auto object-contain"
           />
         </a>
 
@@ -34,8 +33,8 @@ const Header = () => {
                 onClick={() => setActiveLink(link.name)}
                 className={`relative py-2 text-[15px] font-medium transition-colors ${
                   isActive
-                    ? 'text-[#5243e2]'
-                    : 'text-[#1d2238] hover:text-[#5243e2]'
+                    ? "text-[#5243e2]"
+                    : "text-[#1d2238] hover:text-[#5243e2]"
                 }`}
               >
                 {link.name}
@@ -62,7 +61,6 @@ const Header = () => {
             Rezervo
           </a>
         </div>
-
       </div>
     </header>
   );
