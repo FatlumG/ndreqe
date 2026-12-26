@@ -31,11 +31,11 @@ export default function ActiveFilters({ filters, setFilters, onReset }) {
     });
   }
 
-  if (filters.rating !== 4) {
+  if (filters.rating > 0) {
     tags.push({
       id: "rating",
       label: `Vlerësimi: ${filters.rating}+`,
-      onRemove: () => setFilters({ ...filters, rating: 4 }),
+      onRemove: () => setFilters({ ...filters, rating: 0 }),
     });
   }
 
