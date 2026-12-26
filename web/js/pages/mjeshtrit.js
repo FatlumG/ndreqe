@@ -134,7 +134,7 @@ function createCard(p) {
       <p class="professional-tags">${p.tags}</p>
       <div class="professional-footer">
         <p>Nga <strong>${p.price}€</strong></p>
-        <a href="profili.html">Shiko profilin</a>
+        <a href="profili.html" class="btn-profile">Shiko profilin</a>
         <a href="rezervo.html" class="btn-primary">Rezervo</a>
       </div>
     </article>
@@ -353,3 +353,8 @@ if (qytetiNgaBallina) {
 
 updatePriceText();
 applyFilters();
+
+// Filtrat: hapur në PC, mbyllur në telefon
+if (window.innerWidth > 700) {
+  document.querySelector(".filters-panel").open = true;
+}
