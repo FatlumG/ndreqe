@@ -251,7 +251,13 @@
   line-height: 1.1;
   color: var(--color-ink, #161537);
 }
+
+.koment .yjet img {
+  width: 15px;
+}
+
 .yjet {
+  display: flex;
   color: #f59e0b;
   font-size: 13px;
   letter-spacing: 1px;
@@ -334,12 +340,25 @@
   justify-content: center;
   flex-shrink: 0;
 }
+
+.kartela-krye p {
+  display: flex;
+  align-items:center;
+  gap: 7px;
+}
+
+.kartela-krye p img{
+  width: 15px;
+}
+
 .zonat {
   display: flex;
   flex-wrap: wrap;
   gap: 10px;
 }
 .zonat span {
+  display: flex;
+  gap: 7px;
   padding: 7px 14px;
   border-radius: 999px;
   background: var(--color-bg, #f8f9fc);

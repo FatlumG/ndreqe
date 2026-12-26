@@ -22,13 +22,9 @@
       </div>
       <nav class="main-nav">
         <ul>
-          <li><a href="./index.html">Shërbimet</a></li>
-          <li>
-            <a href="./si-funksionon.html" aria-current="page">
-              Si funksionon
-            </a>
-          </li>
-          <li><a href="#">Për profesionistët</a></li>
+          <li><a href="./mjeshtrit.html">Mjeshtrit</a></li>
+          <li><a href="./index.html#si-funksionon">Si funksionon</a></li>
+          <li><a href="./rezervimet.html">Rezervimet e mia</a></li>
         </ul>
       </nav>
       <div class="header-actions">
@@ -53,7 +49,6 @@
       <div class="booking-container">
         <section class="booking-form">
           <h2>Shërbimi dhe orari</h2>
-
           <form novalidate>
             <div class="booking-step" data-step="1">
               <div class="form-group">
@@ -62,12 +57,10 @@
                   <option value="15" selected>Ndërrim rubineti – 15€</option>
                 </select>
               </div>
-
               <div class="form-group">
                 <label for="data">Data</label>
                 <input type="date" id="data" name="data" required />
               </div>
-
               <div class="form-group">
                 <label>Ora</label>
                 <div class="time-slots">
@@ -82,7 +75,6 @@
                   <button type="button" data-time="16:00">16:00</button>
                 </div>
               </div>
-
               <div class="form-group">
                 <label for="pershkrimi">Përshkruaj problemin</label>
                 <textarea
@@ -97,16 +89,13 @@
                   <span>0 / 300</span>
                 </div>
               </div>
-
               <hr />
-
               <div class="form-actions">
                 <button type="button" class="btn-primary" id="next-step">
                   Vazhdo
                 </button>
               </div>
             </div>
-
             <div class="booking-step" data-step="2" hidden>
               <div class="form-group">
                 <label for="emri">Emri dhe mbiemri</label>
@@ -118,7 +107,6 @@
                   required
                 />
               </div>
-
               <div class="form-group">
                 <label for="telefoni">Numri i telefonit</label>
                 <input
@@ -129,9 +117,7 @@
                   required
                 />
               </div>
-
               <hr />
-
               <div class="form-actions">
                 <button type="button" class="btn-secondary" id="previous-step">
                   Mbrapa
@@ -141,7 +127,6 @@
                 </button>
               </div>
             </div>
-
             <div class="booking-step" data-step="3" hidden>
               <div class="booking-review">
                 <p>
@@ -169,9 +154,7 @@
                   <strong id="summary-phone"></strong>
                 </p>
               </div>
-
               <p class="success-message" hidden aria-live="polite"></p>
-
               <div class="form-actions">
                 <button
                   type="button"
@@ -180,7 +163,6 @@
                 >
                   Mbrapa
                 </button>
-
                 <button type="button" class="btn-primary" id="confirm-booking">
                   Konfirmo
                 </button>
