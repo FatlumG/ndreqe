@@ -2,14 +2,86 @@ const PAGE_SIZE = 6;
 let visibleCount = PAGE_SIZE;
 
 const professionals = [
-  { name: "Drita Berisha", category: "Pastrim", city: "Prizren", price: 12, rating: 5.0, reviews: 86, verified: true, tags: "Pastrim i thellë · Produkte eko" },
-  { name: "Arben Krasniqi", category: "Elektricist", city: "Prishtinë", price: 15, rating: 4.9, reviews: 127, verified: true, tags: "Urgjenca · Furnizim" },
-  { name: "Teuta Rexhepi", category: "Hidraulik", city: "Gjilan", price: 14, rating: 4.9, reviews: 77, verified: true, tags: "Zyra · Furnizim" },
-  { name: "Faton Gashi", category: "Hidraulik", city: "Pejë", price: 18, rating: 4.8, reviews: 203, verified: true, tags: "Urgjenca · Boiler" },
-  { name: "Ilir Morina", category: "Mekanik", city: "Ferizaj", price: 30, rating: 4.8, reviews: 141, verified: true, tags: "Në vend · Diagnostikim" },
-  { name: "Blerim Hoxha", category: "Montues", city: "Prishtinë", price: 20, rating: 4.7, reviews: 64, verified: false, tags: "Mobilje · Furnizim" },
-  { name: "Artan Bajrami", category: "Lyerje", city: "Gjakovë", price: 25, rating: 4.6, reviews: 52, verified: false, tags: "Lyerje e brendshme · Riparime" },
-  { name: "Elda Shala", category: "Pastrim", city: "Mitrovicë", price: 16, rating: 4.5, reviews: 39, verified: true, tags: "Pastrim shtëpie · Pastrim pas renovimit" },
+  {
+    name: "Drita Berisha",
+    category: "Pastrim",
+    city: "Prizren",
+    price: 12,
+    rating: 5.0,
+    reviews: 86,
+    verified: true,
+    tags: "Pastrim i thellë · Produkte eko",
+  },
+  {
+    name: "Arben Krasniqi",
+    category: "Elektricist",
+    city: "Prishtinë",
+    price: 15,
+    rating: 4.9,
+    reviews: 127,
+    verified: true,
+    tags: "Urgjenca · Furnizim",
+  },
+  {
+    name: "Teuta Rexhepi",
+    category: "Hidraulik",
+    city: "Gjilan",
+    price: 14,
+    rating: 4.9,
+    reviews: 77,
+    verified: true,
+    tags: "Zyra · Furnizim",
+  },
+  {
+    name: "Faton Gashi",
+    category: "Hidraulik",
+    city: "Pejë",
+    price: 18,
+    rating: 4.8,
+    reviews: 203,
+    verified: true,
+    tags: "Urgjenca · Boiler",
+  },
+  {
+    name: "Ilir Morina",
+    category: "Mekanik",
+    city: "Ferizaj",
+    price: 30,
+    rating: 4.8,
+    reviews: 141,
+    verified: true,
+    tags: "Në vend · Diagnostikim",
+  },
+  {
+    name: "Blerim Hoxha",
+    category: "Montues",
+    city: "Prishtinë",
+    price: 20,
+    rating: 4.7,
+    reviews: 64,
+    verified: false,
+    tags: "Mobilje · Furnizim",
+  },
+  {
+    name: "Artan Bajrami",
+    category: "Lyerje",
+    city: "Gjakovë",
+    price: 25,
+    rating: 4.6,
+    reviews: 52,
+    verified: false,
+    tags: "Lyerje e brendshme · Riparime",
+  },
+  {
+    name: "Elda Shala",
+    category: "Pastrim",
+    city: "Mitrovicë",
+    price: 16,
+    rating: 4.5,
+    reviews: 39,
+    verified: true,
+    tags: "Pastrim shtëpie · Pastrim pas renovimit",
+  },
 ];
 
 // Elementet nga HTML
@@ -33,7 +105,9 @@ function simple(text) {
   return text
     .normalize("NFD")
     .replace(/[\u0300-\u036f]/g, "")
-    .toLowerCase();
+    .toLowerCase()
+    .replace(/ë/g, "e")
+    .replace(/ç/g, "c");
 }
 
 function createCard(p) {
@@ -76,8 +150,10 @@ function getFilters() {
   return {
     search: simple(searchInput.value.trim()),
     categories: categories,
-    city: citySelect.value,
-    rating: Number(document.querySelector("input[name='rating']:checked").value),
+    city: simple(citySelect.value),
+    rating: Number(
+      document.querySelector("input[name='rating']:checked").value,
+    ),
     price: Number(priceInput.value),
     verified: verifiedBox.checked,
   };
@@ -90,7 +166,8 @@ function filterProfessionals(list, f) {
 
     return (
       text.includes(f.search) &&
-      (f.categories.length === 0 || f.categories.includes(simple(p.category))) &&
+      (f.categories.length === 0 ||
+        f.categories.includes(simple(p.category))) &&
       (f.city === "" || f.city === simple(p.city)) &&
       p.rating >= f.rating &&
       p.price <= f.price &&
@@ -114,13 +191,25 @@ function showActiveFilters(f) {
   const tags = [];
 
   f.categories.forEach((c) => {
-    tags.push({ type: "category", value: c, label: c[0].toUpperCase() + c.slice(1) });
+    tags.push({
+      type: "category",
+      value: c,
+      label: c[0].toUpperCase() + c.slice(1),
+    });
   });
   if (f.city !== "") {
-    tags.push({ type: "city", value: "", label: citySelect.options[citySelect.selectedIndex].text });
+    tags.push({
+      type: "city",
+      value: "",
+      label: citySelect.options[citySelect.selectedIndex].text,
+    });
   }
   if (f.rating > 0) {
-    tags.push({ type: "rating", value: "", label: f.rating.toFixed(1) + " e lartë" });
+    tags.push({
+      type: "rating",
+      value: "",
+      label: f.rating.toFixed(1) + " e lartë",
+    });
   }
   if (f.price < 100) {
     tags.push({ type: "price", value: "", label: "Deri në " + f.price + "€" });
@@ -140,13 +229,17 @@ function showActiveFilters(f) {
     .join("");
 
   activeBox.innerHTML =
-    tagsHtml + '<a href="mjeshtrit.html" class="clear-filters">Pastro të gjitha</a>';
+    tagsHtml +
+    '<a href="mjeshtrit.html" class="clear-filters">Pastro të gjitha</a>';
 }
 
 // Funksioni kryesor: filtro, rendit, shfaq
 function applyFilters() {
   const f = getFilters();
-  const result = sortProfessionals(filterProfessionals(professionals, f), sortSelect.value);
+  const result = sortProfessionals(
+    filterProfessionals(professionals, f),
+    sortSelect.value,
+  );
 
   countText.textContent = result.length + " mjeshtër u gjetën";
   showActiveFilters(f);
@@ -184,7 +277,8 @@ function removeFilter(type, value) {
     });
   }
   if (type === "city") citySelect.value = "";
-  if (type === "rating") document.querySelector("input[name='rating'][value='0']").checked = true;
+  if (type === "rating")
+    document.querySelector("input[name='rating'][value='0']").checked = true;
   if (type === "price") {
     priceInput.value = 100;
     updatePriceText();
@@ -220,7 +314,10 @@ loadMore.addEventListener("click", () => {
 });
 
 document.addEventListener("click", (e) => {
-  if (e.target.closest(".clear-filters") || e.target.closest(".empty-state a")) {
+  if (
+    e.target.closest(".clear-filters") ||
+    e.target.closest(".empty-state a")
+  ) {
     e.preventDefault();
     resetFilters();
   }
@@ -230,6 +327,29 @@ document.addEventListener("click", (e) => {
     onFilterChange();
   }
 });
+
+// Merr të dhënat e kërkimit nga faqja kryesore
+const urlParams = new URLSearchParams(window.location.search);
+
+const sherbimiNgaBallina = urlParams.get("sherbimi");
+const qytetiNgaBallina = urlParams.get("qyteti");
+const kerkimiEkzistues = urlParams.get("search");
+
+if (sherbimiNgaBallina) {
+  searchInput.value = sherbimiNgaBallina;
+} else if (kerkimiEkzistues) {
+  searchInput.value = kerkimiEkzistues;
+}
+
+if (qytetiNgaBallina) {
+  const opsioniQytetit = [...citySelect.options].find(
+    (option) => simple(option.textContent) === simple(qytetiNgaBallina),
+  );
+
+  if (opsioniQytetit) {
+    citySelect.value = opsioniQytetit.value;
+  }
+}
 
 updatePriceText();
 applyFilters();
