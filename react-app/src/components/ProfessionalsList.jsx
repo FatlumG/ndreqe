@@ -14,7 +14,7 @@ export default function ProfessionalsList({ professionals: professionalsProp }) 
   return (
     <section className="w-full">
       {list.length === 0 ? (
-        <p className="rounded-xl bg-gray-50 px-6 py-10 text-center text-gray-500">
+        <p className="rounded-xl border border-line bg-mist px-6 py-10 text-center text-muted">
           Nuk u gjet asnjë profesionist.
         </p>
       ) : (
@@ -35,7 +35,7 @@ export default function ProfessionalsList({ professionals: professionalsProp }) 
                 onClick={() =>
                   setVisibleCount((current) => current + PAGE_SIZE)
                 }
-                className="rounded-xl bg-indigo-600 px-6 py-3 font-semibold text-white transition hover:bg-indigo-700"
+                className="rounded-full bg-brand px-6 py-3 font-semibold text-white transition hover:bg-brand-dark"
               >
                 Shfaq më shumë
               </button>
