@@ -1,4 +1,7 @@
-﻿export default function ProfessionalCard({ professional }) {
+﻿import tickIcon from "../assets/icons/tick.svg";
+import starIcon from "../assets/icons/star.svg";
+
+export default function ProfessionalCard({ professional }) {
   const initials = professional.name
     .split(" ")
     .map((word) => word[0])
@@ -18,8 +21,8 @@
             </h2>
 
             {professional.verified && (
-              <span className="rounded-full bg-brand-light px-1.5 py-0.5 text-[9px] font-medium text-brand">
-                ✓ I verifikuar
+              <span className="inline-flex items-center gap-1 rounded-full bg-brand-light px-1.5 py-0.5 text-[9px] font-medium text-brand">
+                <img src={tickIcon} alt="" className="h-3 w-3" /> I verifikuar
               </span>
             )}
           </div>
@@ -29,7 +32,7 @@
           </p>
 
           <p className="mt-1 text-[10px] text-ink">
-            <span className="text-star">★</span>{" "}
+            <img src={starIcon} alt="" className="inline-block h-3 w-3" />{" "}
             {professional.rating.toFixed(1)} · {professional.reviews} vlerësime
           </p>
         </div>
@@ -73,6 +76,7 @@
     </article>
   );
 }
+
 
 
 
