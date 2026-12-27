@@ -1,61 +1,54 @@
 import { useState } from "react";
 import logo from "../assets/logos/a.svg";
 
-const Header = () => {
-  const [activeLink, setActiveLink] = useState("Mjeshtrit");
+const navLinks = [
+  { name: "Shërbimet", href: "#sherbimet" },
+  { name: "Mjeshtrit", href: "#mjeshtrit" },
+  { name: "Si funksionon", href: "#si-funksionon" },
+  { name: "Rezervimet e mia", href: "#rezervimet" },
+  { name: "Për profesionistët", href: "#profesionistet" },
+];
 
-  const navLinks = [
-    { name: "Shërbimet", href: "#sherbimet" },
-    { name: "Mjeshtrit", href: "#mjeshtrit" },
-    { name: "Si funksionon", href: "#si-funksionon" },
-    { name: "Rezervimet e mia", href: "#rezervimet" },
-    { name: "Për profesionistët", href: "#profesionistet" },
-  ];
+const Header = () => {
+  const [open, setOpen] = useState(false);
 
   return (
-    <header className="w-full bg-[#eef2ff]">
-      <div className="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
-        {/* Logo */}
-        <a href="/" className="flex items-center">
-          <img
-            src={logo}
-            alt="Ndreqe Logo"
-            className="h-8 w-auto object-contain"
-          />
+    <header className="relative bg-brand-light">
+      <div className="mx-auto flex h-20 max-w-[1232px] items-center justify-between gap-4 px-4">
+        <a href="/">
+          <img src={logo} alt="Ndreqe Logo" className="h-8 w-auto" />
         </a>
-
-        {/* Navigimi në mes */}
-        <nav className="hidden md:flex items-center gap-9">
-          {navLinks.map((link) => {
-            const isActive = activeLink === link.name;
-            return (
-              <a
-                key={link.name}
-                href={link.href}
-                onClick={() => setActiveLink(link.name)}
-                className={`relative py-2 text-[15px] font-medium transition-colors ${
-                  isActive
-                    ? "text-[#5243e2]"
-                    : "text-[#1d2238] hover:text-[#5243e2]"
-                }`}
-              >
-                {link.name}
-                {isActive && (
-                  <span className="absolute left-0 right-0 -bottom-0.5 h-[2px] bg-[#5243e2] rounded-full" />
-                )}
-              </a>
-            );
-          })}
+        <nav
+          className={`${open ? "flex" : "hidden"} absolute inset-x-4 top-full z-10 flex-col rounded-xl border border-line bg-white px-4 py-2 shadow-lg lg:static lg:flex lg:flex-row lg:gap-8 lg:border-0 lg:bg-transparent lg:p-0 lg:shadow-none`}
+        >
+          {navLinks.map((link) => (
+            <a
+              key={link.name}
+              href={link.href}
+              onClick={() => setOpen(false)}
+              className={`py-3 text-sm font-medium hover:text-brand ${
+                link.name === "Mjeshtrit" ? "text-brand" : "text-ink"
+              }`}
+            >
+              {link.name}
+            </a>
+          ))}
         </nav>
-
-        {/* Butonat në të djathtë */}
-        <div className="flex items-center gap-7">
+        <div className="flex items-center gap-3">
           <a
             href="#rezervo"
-            className="bg-[#5243e2] hover:bg-[#4032c9] text-white text-[15px] font-semibold px-7 py-2.5 rounded-full transition-colors"
+            className="rounded-full bg-brand px-6 py-2.5 text-sm font-semibold text-white hover:bg-brand-dark"
           >
             Rezervo
           </a>
+          <button
+            type="button"
+            aria-label="Hap menunë"
+            onClick={() => setOpen(!open)}
+            className="cursor-pointer px-2 text-2xl text-ink lg:hidden"
+          >
+            ☰
+          </button>
         </div>
       </div>
     </header>

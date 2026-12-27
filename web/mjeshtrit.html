@@ -66,6 +66,7 @@
             type="search"
             name="search"
             placeholder="Kërko sipas emrit ose shërbimit"
+            aria-label="Kërko mjeshtër"
           />
           <button type="submit">Kërko</button>
         </form>
@@ -76,7 +77,7 @@
         <div class="professionals-container">
           <!-- FILTERS -->
           <aside class="filters">
-            <details class="filters-panel" >
+            <details class="filters-panel">
               <summary>Filtrat</summary>
               <form action="mjeshtrit.html" method="get">
                 <fieldset>
@@ -236,27 +237,31 @@
           <div>
             <h3 class="footer-col-title">Kompania</h3>
             <ul class="footer-links">
-              <li><a href="about.html">Rreth nesh</a></li>
-              <li><a href="careers.html">Karriera</a></li>
-              <li><a href="contact.html">Kontakt</a></li>
+              <li><a href="#">Rreth nesh</a></li>
+              <li><a href="#">Karriera</a></li>
+              <li><a href="#">Kontakt</a></li>
             </ul>
           </div>
 
           <div>
             <h3 class="footer-col-title">Shërbimet</h3>
             <ul class="footer-links">
-              <li><a href="mjeshtrit.html">Elektricist</a></li>
-              <li><a href="mjeshtrit.html">Hidraulik</a></li>
-              <li><a href="mjeshtrit.html">Pastrim</a></li>
-              <li><a href="mjeshtrit.html">Lyerje</a></li>
+              <li>
+                <a href="./mjeshtrit.html?sherbimi=Elektricist">Elektricist</a>
+              </li>
+              <li>
+                <a href="./mjeshtrit.html?sherbimi=Hidraulik">Hidraulik</a>
+              </li>
+              <li><a href="./mjeshtrit.html?sherbimi=Pastrim">Pastrim</a></li>
+              <li><a href="./mjeshtrit.html?sherbimi=Lyerje">Lyerje</a></li>
             </ul>
           </div>
           <div>
             <h3 class="footer-col-title">Ndihma</h3>
             <ul class="footer-links">
-              <li><a href="faq.html">Pyetje të shpeshta</a></li>
-              <li><a href="terms.html">Kushtet e përdorimit</a></li>
-              <li><a href="privacy.html">Privatësia</a></li>
+              <li><a href="#">Pyetje të shpeshta</a></li>
+              <li><a href="#">Kushtet e përdorimit</a></li>
+              <li><a href="#">Privatësia</a></li>
             </ul>
           </div>
         </div>
