@@ -1,5 +1,5 @@
 ﻿import tickIcon from "../assets/icons/tick.svg";
-import starIcon from "../assets/icons/star.svg";
+import star from "../assets/icons/review-star.svg";
 
 export default function ProfessionalCard({ professional }) {
   const initials = professional.name
@@ -8,66 +8,66 @@ export default function ProfessionalCard({ professional }) {
     .join("");
 
   return (
-    <article className="rounded-xl border border-line bg-white p-3 shadow-[0_1px_5px_rgba(30,27,75,0.04)]">
-      <div className="flex items-center gap-2.5">
-        <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-brand-light text-xs font-bold text-brand">
+    <article className="flex flex-col gap-4 rounded-2xl border border-line bg-white p-5">
+      <div className="flex items-center gap-4">
+        <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-brand-light text-lg font-bold text-brand">
           {initials}
         </div>
 
-        <div className="min-w-0 flex-1">
-          <div className="flex flex-wrap items-center gap-1.5">
-            <h2 className="text-xs font-bold leading-tight text-ink">
+        <div>
+          <div className="flex flex-wrap items-center gap-2">
+            <h2 className="font-heading font-bold text-ink">
               {professional.name}
             </h2>
 
             {professional.verified && (
-              <span className="inline-flex items-center gap-1 rounded-full bg-brand-light px-1.5 py-0.5 text-[9px] font-medium text-brand">
-                <img src={tickIcon} alt="" className="h-2 w-2" /> I verifikuar
+              <span className="inline-flex items-center gap-1 rounded-full bg-brand-light px-2 py-0.5 text-xs font-medium text-brand">
+                <img src={tickIcon} alt="" className="h-3 w-3" /> I verifikuar
               </span>
             )}
           </div>
 
-          <p className="mt-1 text-[10px] text-muted">
+          <p className="mt-1 text-sm text-muted">
             {professional.category} · {professional.city}
           </p>
 
-          <p className="mt-1 text-[10px] text-ink">
-            <img src={starIcon} alt="" className="inline-block h-3 w-3" />{" "}
+          <p className="mt-1 text-sm text-ink">
+            <span className="text-star">★</span>{" "}
             {professional.rating.toFixed(1)} · {professional.reviews} vlerësime
           </p>
         </div>
       </div>
 
-      <div className="mt-2.5 flex flex-wrap gap-1.5">
+      <div className="flex flex-wrap gap-2">
         {professional.tags.split(" · ").map((tag) => (
           <span
             key={tag}
-            className="rounded-full bg-mist px-2 py-1 text-[9px] text-slate"
+            className="rounded-full bg-mist px-3 py-1 text-xs text-slate"
           >
             {tag}
           </span>
         ))}
       </div>
 
-      <div className="mt-2.5 flex flex-wrap items-center justify-between gap-2 border-t border-line pt-2">
-        <p className="text-[10px] text-muted">
+      <div className="mt-auto flex flex-wrap items-center justify-between gap-3 border-t border-line pt-4">
+        <p className="text-sm text-muted">
           nga{" "}
-          <strong className="text-sm font-bold text-ink">
+          <strong className="text-xl font-bold text-ink">
             {professional.price}€
           </strong>
         </p>
 
-        <div className="flex items-center gap-1.5">
+        <div className="flex gap-2">
           <a
             href="profili.html"
-            className="rounded-full border border-brand px-3 py-1.5 text-[9px] font-medium text-brand transition hover:bg-brand-light"
+            className="rounded-full border border-brand px-4 py-2 text-sm font-medium text-brand hover:bg-brand-light"
           >
             Shiko profilin
           </a>
 
           <a
             href="rezervo.html"
-            className="inline-flex shrink-0 items-center justify-center rounded-full bg-brand px-3 py-1.5 text-[9px] font-medium text-white transition hover:bg-brand-dark"
+            className="rounded-full border border-brand bg-brand px-4 py-2 text-sm font-medium text-white hover:bg-brand-dark"
           >
             Rezervo
           </a>
@@ -76,7 +76,3 @@ export default function ProfessionalCard({ professional }) {
     </article>
   );
 }
-
-
-
-

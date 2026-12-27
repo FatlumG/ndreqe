@@ -5,9 +5,11 @@ const Header = () => {
   const [activeLink, setActiveLink] = useState("Mjeshtrit");
 
   const navLinks = [
+    { name: "Shërbimet", href: "#sherbimet" },
     { name: "Mjeshtrit", href: "#mjeshtrit" },
     { name: "Si funksionon", href: "#si-funksionon" },
     { name: "Rezervimet e mia", href: "#rezervimet" },
+    { name: "Për profesionistët", href: "#profesionistet" },
   ];
 
   return (
@@ -48,12 +50,6 @@ const Header = () => {
 
         {/* Butonat në të djathtë */}
         <div className="flex items-center gap-7">
-          <a
-            href="#kycu"
-            className="text-[15px] font-semibold text-[#5243e2] hover:text-[#4032c9] transition-colors"
-          >
-            Kyçu
-          </a>
           <a
             href="#rezervo"
             className="bg-[#5243e2] hover:bg-[#4032c9] text-white text-[15px] font-semibold px-7 py-2.5 rounded-full transition-colors"
