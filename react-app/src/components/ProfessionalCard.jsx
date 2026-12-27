@@ -31,8 +31,8 @@ export default function ProfessionalCard({ professional }) {
             {professional.category} · {professional.city}
           </p>
 
-          <p className="mt-1 text-sm text-ink">
-            <span className="text-star">★</span>{" "}
+          <p className="mt-1 text-sm text-ink flex gap-2">
+            <img src={star} alt="star icon" className="w-3" />
             {professional.rating.toFixed(1)} · {professional.reviews} vlerësime
           </p>
         </div>
