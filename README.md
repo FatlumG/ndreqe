@@ -36,3 +36,5 @@ npm run dev
 
 - [Repository](https://github.com/FatlumG/ndreqe)
 - [Projects board](https://github.com/users/FatlumG/projects/2/views/1)
+- [Live website](https://ndreqe-web.vercel.app/)
+- [Live React page](https://ndreqe-react.vercel.app/)
