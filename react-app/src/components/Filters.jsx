@@ -1,3 +1,5 @@
+import { useState } from "react";
+
 const categories = [
   { value: "hidraulik", label: "Hidraulik" },
   { value: "elektricist", label: "Elektricist" },
@@ -24,6 +26,8 @@ const ratings = [
 ];
 
 export default function Filters({ filters, setFilters, onReset }) {
+  const [open, setOpen] = useState(false);
+
   const updateFilter = (key, value) => {
     setFilters((previousFilters) => ({
       ...previousFilters,
@@ -43,25 +47,31 @@ export default function Filters({ filters, setFilters, onReset }) {
 
   return (
     <aside className="w-full rounded-xl border border-line bg-white p-5 shadow-sm lg:w-64 lg:shrink-0">
-      <div className="mb-5 flex items-center justify-between">
+      <div className="flex items-center gap-4">
         <h2 className="text-lg font-heading font-bold text-ink">Filtrat</h2>
-
         <button
           type="button"
           onClick={onReset}
-          className="text-sm font-medium text-brand transition-colors hover:text-brand-dark"
+          className="ml-auto text-sm font-medium text-brand transition-colors hover:text-brand-dark"
         >
           Pastro filtrat
         </button>
-      </div>
 
-      <div className="space-y-6">
+        <button
+          type="button"
+          aria-label="Hap filtrat"
+          onClick={() => setOpen(!open)}
+          className="cursor-pointer px-2 text-2xl leading-none text-ink lg:hidden"
+        >
+          {open ? "−" : "+"}
+        </button>
+      </div>
+      <div className={`${open ? "block" : "hidden"} mt-5 space-y-6 lg:block`}>
         {/* Categories */}
         <fieldset>
           <legend className="mb-3 text-sm font-semibold text-ink">
             Shërbimi
           </legend>
-
           <div className="space-y-3">
             {categories.map((category) => (
               <label
@@ -79,7 +89,6 @@ export default function Filters({ filters, setFilters, onReset }) {
             ))}
           </div>
         </fieldset>
-
         <div className="border-t border-line" />
 
         {/* City */}
@@ -90,7 +99,6 @@ export default function Filters({ filters, setFilters, onReset }) {
           >
             Qyteti
           </label>
-
           <select
             id="filter-city"
             value={filters.city}
@@ -98,7 +106,6 @@ export default function Filters({ filters, setFilters, onReset }) {
             className="w-full rounded-lg border border-line bg-white px-3 py-2.5 text-sm text-slate outline-none transition focus:border-brand focus:ring-2 focus:ring-brand/20"
           >
             <option value="">Të gjitha qytetet</option>
-
             {cities.map((city) => (
               <option key={city.value} value={city.value}>
                 {city.label}
@@ -106,7 +113,6 @@ export default function Filters({ filters, setFilters, onReset }) {
             ))}
           </select>
         </div>
-
         <div className="border-t border-line" />
 
         {/* Rating */}
@@ -114,7 +120,6 @@ export default function Filters({ filters, setFilters, onReset }) {
           <legend className="mb-3 text-sm font-semibold text-ink">
             Vlerësimi
           </legend>
-
           <div className="space-y-3">
             {ratings.map((rating) => (
               <label
@@ -134,7 +139,6 @@ export default function Filters({ filters, setFilters, onReset }) {
             ))}
           </div>
         </fieldset>
-
         <div className="border-t border-line" />
 
         {/* Price */}
@@ -146,12 +150,10 @@ export default function Filters({ filters, setFilters, onReset }) {
             >
               Çmimi maksimal
             </label>
-
             <span className="text-sm font-semibold text-brand">
               {filters.price}€
             </span>
           </div>
-
           <input
             id="filter-price"
             type="range"
@@ -164,13 +166,11 @@ export default function Filters({ filters, setFilters, onReset }) {
             }
             className="w-full cursor-pointer accent-brand"
           />
-
           <div className="flex justify-between text-xs text-muted">
             <span>10€</span>
             <span>100€</span>
           </div>
         </div>
-
         <div className="border-t border-line" />
 
         {/* Verified */}

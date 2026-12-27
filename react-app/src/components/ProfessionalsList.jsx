@@ -35,7 +35,7 @@ export default function ProfessionalsList({ professionals: professionalsProp }) 
                 onClick={() =>
                   setVisibleCount((current) => current + PAGE_SIZE)
                 }
-                className="rounded-full bg-brand px-6 py-3 font-semibold text-white transition hover:bg-brand-dark"
+                className="rounded-full bg-brand px-6 py-3 font-semibold text-white transition hover:bg-brand-dark cursor-pointer"
               >
                 Shfaq më shumë
               </button>
