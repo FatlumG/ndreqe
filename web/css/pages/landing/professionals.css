@@ -140,7 +140,7 @@
   color: var(--color-ink);
 }
 
-.professional-booking-information button {
+.professional-booking-information a {
   background-color: var(--color-indigo);
   color: var(--color-white);
   border: none;
@@ -155,7 +155,7 @@
     transform 0.2s ease;
 }
 
-.professional-booking-information button:hover {
+.professional-booking-information a:hover {
   background-color: var(--color-indigo-dark);
   transform: translateY(-2px);
 }
@@ -247,7 +247,7 @@
     grid-row: auto;
   }
 
-  .professional-booking-information button {
+  .professional-booking-information a {
     padding: 10px 16px;
   }
 }
